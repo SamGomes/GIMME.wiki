@@ -2,7 +2,7 @@
 
 ![Adaptation](https://github.com/SamGomes/GIMME/wiki/Images/Adaptation.png)
 
-Adaptation encapsulates all the functionalities of GIMME. It is the highest level class, responsible for initializing and executing adaptation iterations. 
+**Adaptation** encapsulates all the functionalities of GIMME. It is the highest level class, responsible for initializing and executing adaptation iterations. 
 As instances of Adaptation can be initialized and executed whenever, adaptations can dynamically be reconfigured with different arguments. No coupling exists between the player and task models and Adaptation and so, even if the number of players or tasks change, the module can be executed.
 
 # Constructor and Attributes
@@ -25,10 +25,10 @@ This module initializes the Adaptation, getting it ready for the execution of it
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerModelBridge: PlayerModelBridge | - | The connector for the players data model |
-| taskModelBridge: TaskModelBridge | - | The connector for the tasks data model |
-| regAlg: RegressionAlg | RegressionAlg() | The regression algorithm to be used in the adaptation iterations |
-| configsGenAlg: ConfigsGenAlg | ConfigsGenAlg() | The configurations (coalitions structure) generation algorithm to be used in the adaptation iterations |
+| playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model |
+| taskModelBridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the tasks data model |
+| regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | RegressionAlg() | The regression algorithm to be used in the adaptation iterations |
+| configsGenAlg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | ConfigsGenAlg() | The configurations (coalitions structure) generation algorithm to be used in the adaptation iterations |
 | name: string | <empty string> | A name for the Adaptation (for debug or if identification is needed) |
 
 # 
@@ -68,7 +68,7 @@ This method selects a new task tailored to a group through its profile and avera
 
 |Name: expected type | Default value |  Description|
 |----------------------------------------------|--------------------------|-----------------------------------------------------------|
-| bestConfigProfile: InteractionsProfile | - |  the profile to consider |
+| bestConfigProfile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - |  the profile to consider |
 | avgState: PlayerState | - |  the average state to consider |
 
 # 
