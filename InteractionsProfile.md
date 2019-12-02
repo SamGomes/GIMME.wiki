@@ -53,3 +53,11 @@ Calculates the normalized euclidean distance between this and other profile.
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | profileToTest: InteractionsProfile | -| The other profile to compare |
+
+
+# 
+```python 
+reset(): void
+```
+### Description
+Sets all characteristics to the default values.
