@@ -20,7 +20,6 @@ ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlay
 | minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider |
 | maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider |
 | preferredNumberOfPlayersPerGroup: int | None | A preferred group size to consider. When filled, the configurations will follow a fixed group size (with the few smaller groups containing the remaining players) |
-
 | configSizeFreqs: int[] | - | The number of times each configuration size was generated (for statistic purposes) |
 | groupSizeFreqs: int[] | - | The number of times each group size was generated (for statistic purposes) |
 
