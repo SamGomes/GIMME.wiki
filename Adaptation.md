@@ -77,9 +77,6 @@ This method selects a new task tailored to a group through its profile and avera
 
 ```python
 
-playerBridge = MockedPlayerModelBridge()
-taskBridge = MockedTaskModelBridge()
-
 statisticsCourseAdapt = Adaptation()
 statisticsCourseAdapt.init(playerBridge, taskBridge, regAlg = KNNRegression(3), configsGenAlg = GIMMEConfigsGen(numberOfConfigChoices=50, preferredNumberOfPlayersPerGroup = 5, PlayerCharacteristics(ability=0.5, engagement=0.5)), fitAlg = WeightedFitness(), name="Statistics Course Adaptation")
 
