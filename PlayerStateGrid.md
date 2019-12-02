@@ -1,0 +1,48 @@
+![PlayerStateGrid](https://github.com/SamGomes/GIMME/wiki/Images/PlayerStateGrid.png)
+
+This class represents the history of a player's learning states. It couples data stored in PlayerCharacteristics to current adaptation variables such as the current incentivized profile.
+
+
+### Constructor
+
+```python 
+PlayerStateGrid(numCells=1, maxProfilesPerCell=30,  cells=[[]*numCells]): void
+```
+
+### Attributes
+
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| cells: PlayerState[][] | [[]*numCells] | Data structure which stores the past player states. Assumes the default value when ommited |
+| numCells: int | 1 | The number of cells in the grid. |
+| maxProfilesPerCell: int | 30 | The maximum number of stored player states per cell.  |
+| serializedCells: PlayerState[] | [] | Data structure which stores all of the past player states. Its use is internal and for better efficiency when calling getAllStates. |
+
+# Methods
+
+```python 
+reset(): void
+```
+### Description
+Sets all characteristics to the default values.
+
+#
+
+```python 
+pushToGrid(playerState: PlayerState): void
+```
+### Description
+Adds a new datapoint to the player grid.
+
+
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| playerState: PlayerState | - | The datapoint to add to the grid. |
+
+#
+
+```python 
+getAllStates(): PlayerState[]
+```
+### Description
+Returns all current stored datapoints.
