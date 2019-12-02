@@ -13,7 +13,7 @@ PseudoOptimalConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, ma
 ### Attributes
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| simulationFunc: function(playerModelBridge: PlayerModelBridge, profile: InteractionsProfile, playerId: int) | - | The function which simulates new states for players |
+| simulationFunc: _function(playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge), profile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile), playerId: int)_ | - | A reference to the function which simulates new states for players |
 
 
 # Methods
