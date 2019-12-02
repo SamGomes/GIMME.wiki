@@ -1,4 +1,4 @@
-![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/RegressionAlg.png)
+![RegressionAlg](https://github.com/SamGomes/GIMME/wiki/Images/RegressionAlg.png)
 
 RegressionAlg is an abstract base class for the regression algorithms. These algorithms can be called to make predictions about players' next states while performing some of the group organization algorithms. Currently, GIMME implements only KNN for regression. However, this is open to extension by using Neural Networks, Reinforcement Learning, etc...
 
