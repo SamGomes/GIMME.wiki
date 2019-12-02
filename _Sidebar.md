@@ -7,7 +7,7 @@
 - [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
 - [RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
 - [GIMMEConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/GIMMEConfigsGenAlg)
-- [PseudoOptimalGenAlg](https://github.com/SamGomes/GIMME/wiki/PseudoOptimalConfigsGenAlg)
+- [AccurateConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGenAlg)
 - [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
 
 **Regression**
