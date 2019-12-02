@@ -6,7 +6,7 @@
 **Configuration Generation**
 - [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
 - [RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
-- [GIMMEConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/GIMMEConfigsGenAlg)
+- [SimpleConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenAlg)
 - [AccurateConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGenAlg)
 - [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
 
