@@ -1,3 +1,4 @@
+![PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/Images/PlayerCharacteristics.png)
 
 This class adds to the data model of an Interactions Profile some utility methods used to calculate distances.
 
@@ -12,10 +13,10 @@ InteractionsProfile(K_i, K_cp, K_mh, K_pa): void
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| K_i: float | 0 | The "individual" dimension |
-| K_cp: float | 0 | The "competition" dimension |
-| K_mh: float | 0 | The "mutual help" dimension |
-| K_pa: float | 0 | The "psychic altruistic" dimension |
+| K_i: float | 0.0 | The "individual" dimension. Ranges between 0.0 and 1.0. |
+| K_cp: float | 0.0 | The "competition" dimension. Ranges between 0.0 and 1.0. |
+| K_mh: float | 0.0 | The "mutual help" dimension. Ranges between 0.0 and 1.0. |
+| K_pa: float | 0.0 | The "psychic altruistic" dimension. Ranges between 0.0 and 1.0. |
 
 
 # Methods
