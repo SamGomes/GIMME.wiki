@@ -14,8 +14,8 @@ PlayerState(creationTime, profile, characteristics, dist): void
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | creationTime: Time | current time | Timestep representing the time when the instance was created. |
-| profile: InteractionsProfile | 0.0 | The current incentivized profile. |
-| characteristics: PlayerCharacteristics | 0.0 | The current characteristics of the player.  |
+| profile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | 0.0 | The current incentivized profile. |
+| characteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | 0.0 | The current characteristics of the player.  |
 | dist: float | 0.0 | Used as an auxiliary variable to store the distance between other profiled PlayerState. |
 
 
@@ -40,7 +40,7 @@ Calculates the squared euclidean distance between this and other profile.
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: InteractionsProfile | -| The other profile to compare |
+| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
 
 
 #
@@ -52,7 +52,7 @@ Calculates the normalized euclidean distance between this and other profile.
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: InteractionsProfile | -| The other profile to compare |
+| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
 
 #
 
