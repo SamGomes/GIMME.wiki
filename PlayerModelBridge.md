@@ -23,7 +23,7 @@ Called by GIMME whenever a PlayerState needs to be stored in the history of the 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerId: int | - | The id of the player to consider. |
-| newState: PlayerState | - | The new player state to store. |
+| newState: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | - | The new player state to store. |
 
 #
 
@@ -123,7 +123,7 @@ Called by GIMME whenever new values have to be saved for a player's characterist
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerId: int | - | The id of the player to consider. |
-| characteristics: PlayerCharacteristics | - | The new characteristics to store. |
+| characteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - | The new characteristics to store. |
 
 # Example
 
