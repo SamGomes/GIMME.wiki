@@ -1,4 +1,4 @@
-# [GIMME Core](https://github.com/SamGomes/GIMME/wiki/API-Documentation)
+# [GIMME Core](https://github.com/SamGomes/GIMME/wiki/GIMME-Core)
 
 **Adaptation**
 - [Adaptation](https://github.com/SamGomes/GIMME/wiki/Adaptation)
