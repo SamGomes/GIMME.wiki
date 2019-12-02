@@ -1,5 +1,3 @@
-# AccurateConfigsGenAlg
-
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It is similar to GIMMEConfigsGen, but uses a simulation function to calculate the next states of the players instead of using a [Regression Algorithm]. Can be seen as a generalization of GIMMEConfigsGen.
 
 # Constructor and Attributes
