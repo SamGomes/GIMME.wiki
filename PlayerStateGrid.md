@@ -1,6 +1,6 @@
 ![PlayerStateGrid](https://github.com/SamGomes/GIMME/wiki/Images/PlayerStateGrid.png)
 
-This class represents the history of a player's learning states. It couples data stored in PlayerCharacteristics to current adaptation variables such as the current incentivized profile.
+This class represents the history of a player's learning states. Each data point can be either the player state or the increases observed from a previous state, depending on the implementation. It couples data stored as [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) to current adaptation variables such as the current incentivized profile.
 
 
 ### Constructor
