@@ -16,7 +16,6 @@ PlayerState(creationTime, profile, characteristics, dist): void
 | creationTime: Time | current time | Timestep representing the time when the instance was created. |
 | profile: InteractionsProfile | 0.0 | The current incentivized profile. |
 | characteristics: PlayerCharacteristics | 0.0 | The current characteristics of the player.  |
-
 | dist: float | 0.0 | Used as an auxiliary variable to store the distance between other profiled PlayerState. |
 
 
