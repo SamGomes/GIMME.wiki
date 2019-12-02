@@ -1,6 +1,6 @@
 ![PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/Images/PlayerCharacteristics.png)
 
-This class represents the data of the characteristics of a player.
+This class stores the learning characteristics of a player.
 
 ### Constructor
 
