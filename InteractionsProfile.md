@@ -1,4 +1,4 @@
-![PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/Images/PlayerCharacteristics.png)
+![InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/Images/InteractionsProfile.png)
 
 This class adds to the data model of an Interactions Profile some utility methods used to calculate distances.
 
