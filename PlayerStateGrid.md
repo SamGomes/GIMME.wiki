@@ -42,7 +42,7 @@ Adds a new datapoint to the player grid.
 #
 
 ```python 
-getAllStates(): [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[]
+getAllStates(): PlayerState[]
 ```
 ### Description
 Returns all current stored datapoints.
