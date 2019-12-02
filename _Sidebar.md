@@ -11,7 +11,7 @@
 - [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
 
 **Regression**
-- [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
+- [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
 - [KNNRegression](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
 
 **Auxiliary Structs**
