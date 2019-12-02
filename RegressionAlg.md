@@ -15,7 +15,7 @@ RegressionAlg(playerModelBridge: PlayerModelBridge)
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerModelBridge: PlayerModelBridge | - | The connector for the players data model |
+| playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model |
 
 
 # Methods
@@ -28,5 +28,5 @@ Actually predicts a state for a player when facing a profile.
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profile: InteractionsProfile | -| The profile for which to estimate a player state |
+| profile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The profile for which to estimate a player state |
 | playerId: int | -| The id of the player for which to estimate a player state |
