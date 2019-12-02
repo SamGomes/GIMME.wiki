@@ -85,5 +85,5 @@ statisticsCourseAdapt.init(playerBridge, taskBridge, regAlg = KNNRegression(3), 
 
 #do 50 iterations of statisticsCourseAdapt and print each chosen configuration
 for i in range(50):
-    print(statisticsCourseAdapt.iterate()["groups])
+    print(statisticsCourseAdapt.iterate()["groups"]) #print best iteration
 ```
