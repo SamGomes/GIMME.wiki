@@ -18,8 +18,6 @@ ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlay
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerModelBridge: PlayerModelBridge | - | The connector for the players data model |
-| regAlg: RegressionAlg | - | The regression algorithm used to predict new states from the existing ones |
-| qualityWeights: PlayerCharacteristics | PlayerCharacteristics(ability=0.5, engagement=0.5) | Weights to consider when calculating the quality of predicted group states |
 | numberOfConfigChoices: int | 100 | The connector for the tasks data model |
 | minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider |
 | maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider |
