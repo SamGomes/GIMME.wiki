@@ -1,4 +1,4 @@
-This class contains the procedure for the formation of purely random group organizations. No optimization technique is used. Pure randomness.
+This class contains the procedure for the formation of purely random group organizations. No optimization technique is used. Pure randomness. The random organizations are uniformely distributed.
 
 # Constructor and Attributes
 
