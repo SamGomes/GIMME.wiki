@@ -1,5 +1,3 @@
-# GIMMECore
-
 ![GIMMECore](https://github.com/SamGomes/GIMME/wiki/Images/GIMMECore.png)
 
 ## Description
