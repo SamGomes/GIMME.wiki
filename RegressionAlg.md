@@ -30,3 +30,12 @@ Actually predicts a state for a player when facing a profile.
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | profile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The profile for which to estimate a player state |
 | playerId: int | -| The id of the player for which to estimate a player state |
+
+
+# Example
+
+```python
+regressionAlg = KNNRegression(playerBridge, 5)
+print(regressionAlg.predict(InteractionsProfile(0.2,0.5,0.6,0.2), 5))
+#return: <PlayerStructs.PlayerState object at 0x7fe5452a0b10>
+```
