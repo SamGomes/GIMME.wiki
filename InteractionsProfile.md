@@ -29,7 +29,7 @@ Calculates the euclidean distance between this and other profile.
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: InteractionsProfile | -| The other profile to compare |
+| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
 
 #
 ```python 
@@ -40,7 +40,7 @@ Calculates the squared euclidean distance between this and other profile.
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: InteractionsProfile | -| The other profile to compare |
+| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
 
 
 #
@@ -52,7 +52,7 @@ Calculates the normalized euclidean distance between this and other profile.
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: InteractionsProfile | -| The other profile to compare |
+| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
 
 
 # 
