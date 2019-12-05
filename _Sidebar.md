@@ -1,5 +1,6 @@
-# [GIMME Core](https://github.com/SamGomes/GIMME/wiki/GIMMECore)
+# [Architecture](https://github.com/SamGomes/GIMME/wiki/Architecture)
 
+# API
 **Adaptation**
 - [Adaptation](https://github.com/SamGomes/GIMME/wiki/Adaptation)
 
@@ -24,3 +25,6 @@
 - [Model Bridges](https://github.com/SamGomes/GIMME/wiki/Model-Bridges)
 - [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge)
 - [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge)
+
+# Examples
+- [Simulating a course](https://github.com/SamGomes/GIMME/wiki/Simulating-a-course)
