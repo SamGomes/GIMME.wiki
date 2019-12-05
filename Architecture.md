@@ -1,6 +1,7 @@
 ![GIMMECore](https://github.com/SamGomes/GIMME/wiki/Images/GIMMECore.png)
 
-## Description
-This module acts just as a wrapper for the whole GIMME API. It imports all the necessary core modules: [Adaptation](https://github.com/SamGomes/GIMME/wiki/Adaptation), [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg), [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg), the auxiliary structures [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile), [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics), [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) and [PlayerStateGrid](https://github.com/SamGomes/GIMME/wiki/PlayerStateGrid), and the [Model Bridges](https://github.com/SamGomes/GIMME/wiki/Model-Bridges).
+GIMME is divided in several sub-modules. The relations between them are illustrated above:
+the class [Adaptation](https://github.com/SamGomes/GIMME/wiki/Adaptation) uses [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) to select an adequate group organization in each call; [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) uses [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) to predict new player states and evaluate the quality of a configuration; Finally, all submodules use the auxiliary structures [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile), [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics), [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) and [PlayerStateGrid](https://github.com/SamGomes/GIMME/wiki/PlayerStateGrid).
+Alongside, [Model Bridges](https://github.com/SamGomes/GIMME/wiki/Model-Bridges) allow transparent model connections whenever data needs to be fetched.
 
 
