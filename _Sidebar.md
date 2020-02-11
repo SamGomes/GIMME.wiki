@@ -25,8 +25,3 @@
 - [Model Bridges](https://github.com/SamGomes/GIMME/wiki/Model-Bridges)
 - [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge)
 - [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge)
-
-## Examples
-- [Model Mocks](https://github.com/SamGomes/GIMME/wiki/Model-Mocks)
-- [Simulation](https://github.com/SamGomes/GIMME/wiki/Simulation)
-- [Plots Only](https://github.com/SamGomes/GIMME/wiki/Plots-Only)
