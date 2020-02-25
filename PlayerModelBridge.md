@@ -128,6 +128,50 @@ Called by GIMME whenever new values have to be saved for a player's characterist
 # Example
 
 ```python
+from GIMMECore import PlayerModelBridge
+
+class CustomPlayerModelBridge(PlayerModelBridge):
+	def __init__(self, players):
+		self.players = players
+		self.numPlayers = len(players)
+
+
+	def registerNewPlayer(self, playerId, name, currState, pastModelIncreasesGrid, currModelIncreases, personality):
+		self.players[int(playerId)] = PlayerModelMock(playerId, name, currState, pastModelIncreasesGrid, currModelIncreases, personality)	
+	def resetPlayer(self, playerId):
+		self.players[int(playerId)].currState.reset()
+	def updatePlayerState(self, playerId, newState):
+		self.players[int(playerId)].currState = newState
+	def savePlayerState(self, playerId, increases, newState):
+		self.players[int(playerId)].currState = newState
+		self.players[int(playerId)].pastModelIncreasesGrid.pushToGrid(increases)
+
+	def setBaseLearningRate(self, playerId, blr):
+		self.players[int(playerId)].baseLearningRate = blr
+	def getBaseLearningRate(self, playerId):
+		return self.players[int(playerId)].baseLearningRate
+
+	def getAllPlayerIds(self):
+		return [int(i) for i in range(self.numPlayers)]
+
+	def getPlayerName(self, playerId):
+		return self.players[int(playerId)].name
+	def getPlayerCurrState(self,  playerId):
+		return self.players[int(playerId)].currState
+	def getPlayerCurrProfile(self,  playerId):
+		return self.players[int(playerId)].currState.profile
+	def getPlayerStateGrid(self, playerId):
+		return self.players[int(playerId)].pastModelIncreasesGrid
+	def getPlayerCurrCharacteristics(self, playerId):
+		return self.players[int(playerId)].currState.characteristics
+	def getPlayerPersonality(self, playerId):
+		return self.players[int(playerId)].personality
+
+	def setPlayerPersonality(self, playerId, personality):
+		self.players[int(playerId)].personality = personality
+	def setPlayerCharacteristics(self, playerId, characteristics):
+		self.players[int(playerId)].currState.characteristics = characteristics
+
 
 
 ``` 
