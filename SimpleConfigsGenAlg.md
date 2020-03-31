@@ -20,7 +20,7 @@ SimpleConfigsGen(playerModelBridge, regAlg, preferredNumberOfPlayersPerGroup,  n
 | qualityWeights: PlayerCharacteristics | (ability: 0.5, engagement: 0.5) | The importance given to each player characteristic when computing the quality of a configuration |
 | allPlayersInited: bool | True | When False, the groups are formed randomly instead, as it represents a state where players are still forming their states.|
 
-(No more additional attributes besides the ones from the base class ConfigsGenAlg)
+(No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg))
 
 # Methods
 
