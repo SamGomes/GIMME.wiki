@@ -8,15 +8,29 @@ Described as the best initial approach to explore. Details can be found in the [
 ### Constructor
 
 ```python 
-ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, preferredNumberOfPlayersPerGroup, fitnessWeights, regAlg)
+SimpleConfigsGen(playerModelBridge, regAlg, preferredNumberOfPlayersPerGroup,  numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights, allPlayersInited)
 ```
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | KNNRegression(playerModelBridge, 5) | The regression algorithm to be used in the adaptation iterations |
+| qualityWeights: PlayerCharacteristics | (ability: 0.5, engagement: 0.5) | The importance given to each player characteristic when computing the quality of a configuration |
+| allPlayersInited: bool | True | When False, the groups are formed randomly instead, as it represents a state where players are still forming their states.|
 
 ### Attributes
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | - | The regression algorithm used to predict new states from the existing ones |
-| qualityWeights: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | PlayerCharacteristics(ability=0.5, engagement=0.5) | Weights to consider when calculating the quality of predicted group states |
+| regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | KNNRegression(playerModelBridge, 5) | The regression algorithm to be used in the adaptation iterations |
+| qualityWeights: PlayerCharacteristics | (ability: 0.5, engagement: 0.5) | The importance given to each player characteristic when computing the quality of a configuration |
+| allPlayersInited: bool | True | When False, the groups are formed randomly instead, as it represents a state where players are still forming their states.|
 
 # Methods
-(No additional methods besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
+
+```python 
+areAllPlayersInited(areAllPlayersInited: bool): void
+```
+### Description
+Sets the attribute ```allPlayersInited```.
+# 
+
+(No more additional methods besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
