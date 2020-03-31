@@ -1,7 +1,7 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
 [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) is an abstract base class for the group organization algorithms. These algorithms are usually called coalition structure generation algorithms.
-GIMME implements a few of them, such as a random generation, one which does not save any information between iterations, a genetic driven approach, etc...  
+GIMME currently implements a few of them, such as: a purely random generator; an exploratory algorithm which does not save any information between iterations; a genetic driven approach (still to be fully implemented); etc...  
 
 # Constructor and Attributes
 

@@ -1,6 +1,6 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It is similar to GIMMEConfigsGen, but uses a simulation function to calculate the next states of the players instead of using a [Regression Algorithm]. Can be seen as a generalization of GIMMEConfigsGen.
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It is similar to SimpleConfigsGen, but uses a simulation function to calculate the next states of the players instead of using a [Regression Algorithm]. Can be seen as a derivative of SimpleConfigsGen.
 
 # Constructor and Attributes
 
