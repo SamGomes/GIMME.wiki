@@ -16,7 +16,7 @@ Adaptation()
 # Methods
 
 ```python 
-init(playerModelBridge, taskModelBridge, regAlg, configsGenAlg, name): void
+init(playerModelBridge, taskModelBridge, configsGenAlg, name): void
 ```
 ### Description
 This module initializes the Adaptation, getting it ready for the execution of iterations.
@@ -27,7 +27,6 @@ This module initializes the Adaptation, getting it ready for the execution of it
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model |
 | taskModelBridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the tasks data model |
-| regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | RegressionAlg() | The regression algorithm to be used in the adaptation iterations |
 | configsGenAlg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | ConfigsGenAlg() | The configurations (coalitions structure) generation algorithm to be used in the adaptation iterations |
 | name: string | <empty string> | A name for the Adaptation (for debug or if identification is needed) |
 
