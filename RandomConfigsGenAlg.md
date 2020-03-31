@@ -7,7 +7,7 @@ This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/
 ### Constructor
 
 ```python 
-ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, preferredNumberOfPlayersPerGroup, fitnessWeights, regAlg)
+RandomConfigsGen(playerModelBridge, preferredNumberOfPlayersPerGroup, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup)
 ```
 
 ### Attributes
