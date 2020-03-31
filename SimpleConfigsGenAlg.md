@@ -13,6 +13,7 @@ SimpleConfigsGen(playerModelBridge, regAlg, preferredNumberOfPlayersPerGroup,  n
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | KNNRegression(playerModelBridge, 5) | The regression algorithm to be used in the adaptation iterations |
+| numberOfConfigChoices: int | 100 | The number of configurations to generate, from where to choose the best one. |
 | qualityWeights: PlayerCharacteristics | (ability: 0.5, engagement: 0.5) | The importance given to each player characteristic when computing the quality of a configuration |
 | allPlayersInited: bool | True | When False, the groups are formed randomly instead, as it represents a state where players are still forming their states.|
 
