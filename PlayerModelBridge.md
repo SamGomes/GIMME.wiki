@@ -74,19 +74,6 @@ Called by GIMME whenever the current PlayerCharacteristics is needed. Must retur
 #
 
 ```python 
-setPlayerCharacteristics(playerId, characteristics): void
-```
-### Description
-Called by GIMME whenever new values have to be saved for a player's characteristics.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-| characteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - | The new characteristics to store. |
-#
-
-```python 
 getPlayerStateGrid(playerId): PlayerStateGrid
 ```
 ### Description
@@ -190,9 +177,7 @@ class CustomPlayerModelBridge(PlayerModelBridge):
 		self.players[int(playerId)] = PlayerModelMock(playerId, name, currState, pastModelIncreasesGrid, currModelIncreases, personality)	
 	def resetPlayer(self, playerId):
 		self.players[int(playerId)].currState.reset()
-	def updatePlayerState(self, playerId, newState):
-		self.players[int(playerId)].currState = newState
-	def savePlayerState(self, playerId, increases, newState):
+	def setAndSavePlayerStateToGrid(self, playerId, increases, newState):
 		self.players[int(playerId)].currState = newState
 		self.players[int(playerId)].pastModelIncreasesGrid.pushToGrid(increases)
 
@@ -219,8 +204,11 @@ class CustomPlayerModelBridge(PlayerModelBridge):
 
 	def setPlayerPersonality(self, playerId, personality):
 		self.players[int(playerId)].personality = personality
+
 	def setPlayerCharacteristics(self, playerId, characteristics):
 		self.players[int(playerId)].currState.characteristics = characteristics
+	def setPlayerProfile(self, playerId, profile):
+		self.players[int(playerId)].currState.profile = profile
 
 
 
