@@ -16,6 +16,8 @@ AccurateConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumb
 | qualityWeights: PlayerCharacteristics | (ability: 0.5, engagement: 0.5) | The importance given to each player characteristic when computing the quality of a configuration |
 
 
+(No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
+
 
 # Methods
 (No additional methods besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
