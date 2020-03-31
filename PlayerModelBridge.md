@@ -128,7 +128,37 @@ Called to save the preference a player has for a specific profile.
 
 
 ```python 
-savePlayerState(playerId, increases, newState): void
+setPlayerCharacteristics(playerId, characteristics): void
+```
+### Description
+Called to set the characteristics of a player without saving in the history.
+
+### Attributes
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| playerId: int | - | The id of the player to consider. 
+| characteristics: PlayerCharacteristics | - | The characteristics to save. |
+
+#
+
+
+```python 
+setPlayerProfile(playerId, profile): void
+```
+### Description
+Called to set the profile of a player without saving in the history.
+
+### Attributes
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| playerId: int | - | The id of the player to consider. 
+| profile: InteractionsProfile | - | The profile to save. |
+
+#
+
+
+```python 
+setAndSavePlayerStateToGrid(playerId, increases, newState): void
 ```
 ### Description
 Called by GIMME whenever a PlayerState needs to be stored in the history of the player with id playerId.
