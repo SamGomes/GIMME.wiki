@@ -33,7 +33,7 @@ Called by GIMME whenever the InteractionsProfile of a certain task is needed. Mu
 
 
 ```python 
-getTaskMinRequiredAbility(taskId): float
+getMinTaskRequiredAbility(taskId): float
 ```
 ### Description
 Called by GIMME whenever an estimation for the difficulty percentage of the task is needed. Must return an float.
@@ -45,7 +45,7 @@ Called by GIMME whenever an estimation for the difficulty percentage of the task
 
 
 ```python 
-getTaskDuration(taskId): Date
+getMinTaskDuration(taskId): Date
 ```
 ### Description
 Called by GIMME whenever an estimation for the duration of the task is needed. Must return a Date.
