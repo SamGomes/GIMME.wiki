@@ -16,13 +16,9 @@ ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlay
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model |
-| numberOfConfigChoices: int | 100 | The connector for the tasks data model |
+| preferredNumberOfPlayersPerGroup: int | None | A preferred group size to consider. When filled (=/= None), the configurations will follow a fixed group size (with the few smaller groups containing the remaining players) |
 | minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider |
 | maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider |
-| preferredNumberOfPlayersPerGroup: int | None | A preferred group size to consider. When filled, the configurations will follow a fixed group size (with the few smaller groups containing the remaining players) |
-| configSizeFreqs: int[] | - | The number of times each configuration size was generated (for statistic purposes) |
-| groupSizeFreqs: int[] | - | The number of times each group size was generated (for statistic purposes) |
-
 
 # Methods
 
