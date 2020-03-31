@@ -14,20 +14,6 @@ PlayerModelBridge()
 # Methods
 
 ```python 
-savePlayerState(playerId, newState): void
-```
-### Description
-Called by GIMME whenever a PlayerState needs to be stored in the history of the player with id playerId.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-| newState: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | - | The new player state to store. |
-
-#
-
-```python 
 resetPlayer(playerId): void
 ```
 ### Description
@@ -88,6 +74,19 @@ Called by GIMME whenever the current PlayerCharacteristics is needed. Must retur
 #
 
 ```python 
+setPlayerCharacteristics(playerId, characteristics): void
+```
+### Description
+Called by GIMME whenever new values have to be saved for a player's characteristics.
+
+### Attributes
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| playerId: int | - | The id of the player to consider. |
+| characteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - | The new characteristics to store. |
+#
+
+```python 
 getPlayerStateGrid(playerId): PlayerStateGrid
 ```
 ### Description
@@ -114,22 +113,43 @@ Called by GIMME whenever it wants to know the preference a player has for a spec
 #
 
 ```python 
-setPlayerCharacteristics(playerId, characteristics): void
+setPlayerPersonality(playerId, personality): void
 ```
 ### Description
-Called by GIMME whenever new values have to be saved for a player's characteristics.
+Called to save the preference a player has for a specific profile.
+
+### Attributes
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| playerId: int | - | The id of the player to consider. 
+| personality: PlayerCharacteristics | - | The preference to save. |
+
+#
+
+
+```python 
+savePlayerState(playerId, increases, newState): void
+```
+### Description
+Called by GIMME whenever a PlayerState needs to be stored in the history of the player with id playerId.
 
 ### Attributes
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerId: int | - | The id of the player to consider. |
-| characteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - | The new characteristics to store. |
+| increases: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - | [for efficiency] Increases from last state. |
+| newState: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | - | The new player state to store. |
+
+#
+
+
+
 
 # Example
 
 ```python
-from GIMMECore import PlayerModelBridge
 
+#custom player bridge which adds other auxiliary methods to the interface methods
 class CustomPlayerModelBridge(PlayerModelBridge):
 	def __init__(self, players):
 		self.players = players
@@ -171,6 +191,7 @@ class CustomPlayerModelBridge(PlayerModelBridge):
 		self.players[int(playerId)].personality = personality
 	def setPlayerCharacteristics(self, playerId, characteristics):
 		self.players[int(playerId)].currState.characteristics = characteristics
+
 
 
 
