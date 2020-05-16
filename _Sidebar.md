@@ -6,12 +6,12 @@
 
 **Configuration Generation**
 - [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
-- [RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
-- [SimpleConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenAlg)
+- [RandomConfigsGen](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGen)
+- [SimpleConfigsGen](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGen)
 - [SimpleConfigsGenAlgVer1](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenAlgVer1)
 - [SimpleConfigsGenAlgVer2](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenAlgVer2)
-- [AccurateConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGenAlg)
-- [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
+- [AccurateConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGen)
+- [EvolutionaryConfigsGen](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGen)
 
 **Regression**
 - [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
