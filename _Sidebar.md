@@ -8,6 +8,8 @@
 - [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
 - [RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
 - [SimpleConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenAlg)
+- [SimpleConfigsGenAlgVer1](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenAlgVer1)
+- [SimpleConfigsGenAlgVer2](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenAlgVer2)
 - [AccurateConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGenAlg)
 - [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
 
