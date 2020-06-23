@@ -7,11 +7,15 @@
 **Configuration Generation**
 - [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
 - [RandomConfigsGen](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGen)
-- [SimpleConfigsGen](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGen)
-- [SimpleConfigsGenAlgVer1](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenVer1)
-- [SimpleConfigsGenAlgVer2](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGenVer2)
+- [StochasticHillclimberConfigsGen](https://github.com/SamGomes/GIMME/wiki/StochasticHillclimberConfigsGen)
+- [SimulatedAnnealingConfigsGen](https://github.com/SamGomes/GIMME/wiki/SimulatedAnnealingConfigsGen)
 - [AccurateConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGen)
 - [EvolutionaryConfigsGen](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGen)
+
+**Personality Estimation**
+- [PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/PersonalityEstAlg)
+- [ExploitationPersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/ExploitationPersonalityEstAlg)
+- [ExplorationPersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/ExplorationPersonalityEstAlg)
 
 **Regression**
 - [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
