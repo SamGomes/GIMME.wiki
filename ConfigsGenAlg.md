@@ -16,19 +16,35 @@ ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlay
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model |
+| interactionsProfileTemplate: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - | A template for creating new profiles. The template acts as a facilitator to not only the number of interaction dimensions to be considered, but also their designations. |
 | preferredNumberOfPlayersPerGroup: int | None | A preferred group size to consider. When filled (=/= None), the configurations will try following a fixed group size (with the few smaller groups containing the remaining players) |
 | minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider |
 | maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider |
 
 # Methods
 
+
+```python 
+init(): void
+```
+### Description
+Abstract method to be used for initializing a configuration algorithm if data is stored between iterations.
+# 
+
 ```python 
 reset(): void
 ```
 ### Description
-Abstract method used to reset the configuration algorithm if data is stored between iterations. Nothing is done otherwise.
-
+Abstract method to be used for resetting the configuration algorithm if data is stored between iterations.
 # 
+
+```python 
+randomConfigGenerator(playerIds, minNumGroups, maxNumGroups): void
+```
+### Description
+Auxiliary method which generates a random group configuration.
+# 
+
 ```python 
 organize(): int[][]
 ```
