@@ -1,7 +1,7 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It uses an evolutionary algorithm to optimize the generation of group configurations.
-_Note: still in development_
+_Note: In development_
 
 # Constructor and Attributes
 
