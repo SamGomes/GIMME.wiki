@@ -1,6 +1,6 @@
-The first implementation of [SimpleConfigsGen](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGen). It uses a [PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/PersonalityEstAlg) to estimate all players' personalities, before averaging them for each group [InteractionProfile](https://github.com/SamGomes/GIMME/wiki/InteractionProfile).
-
-_Note: Currently, does not extend [SimpleConfigsGen](https://github.com/SamGomes/GIMME/wiki/SimpleConfigsGen)_
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of group organizations which optimizes the state of the players, inspired by the Stochastic Hillclimb local search. The optimization is naively performed per-iteration and minimal data is stored among iterations. This may entail sub-optimal convergence but it is a simple way to assure adaptation to dynamic environments.
+In each iteration, it uses a [PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/PersonalityEstAlg) to estimate all players' personalities, before averaging them for each group [InteractionProfile](https://github.com/SamGomes/GIMME/wiki/InteractionProfile). After computing the quality of different configurations, the algorithm selects the best.
+Described in our research as an adequate initial approach to explore.
 
 
 # Constructor and Attributes
@@ -8,7 +8,7 @@ _Note: Currently, does not extend [SimpleConfigsGen](https://github.com/SamGomes
 ### Constructor
 
 ```python 
-SimpleConfigsGenVer1(playerModelBridge, regAlg, persEstAlg, preferredNumberOfPlayersPerGroup,  numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights, allPlayersInited)
+StochasticHillclimberConfigsGen(playerModelBridge, interactionsProfileTemplate, regAlg, persEstAlg, numberOfConfigChoices, preferredNumberOfPlayersPerGroup, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights)
 ```
 
 ### Attributes
@@ -23,7 +23,6 @@ SimpleConfigsGenVer1(playerModelBridge, regAlg, persEstAlg, preferredNumberOfPla
 (No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg))
 
 # Methods
-
 ```python 
 calcQuality(state: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)): float
 ```
@@ -31,4 +30,8 @@ calcQuality(state: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerSt
 Computes the quality of a player state, between 0 and 1. A higher value means better quality.
 # 
 
-(No more additional methods besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg))
+
+# Method Overrides
+```python 
+organize(): int[][]
+```
