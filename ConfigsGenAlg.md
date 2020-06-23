@@ -21,6 +21,7 @@ ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlay
 | minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider |
 | maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider |
 
+
 # Methods
 
 
