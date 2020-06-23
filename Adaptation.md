@@ -3,7 +3,7 @@
 ![Adaptation](https://github.com/SamGomes/GIMME/wiki/Images/Adaptation.png)
 
 **Adaptation** encapsulates all the functionalities of GIMME. It is the highest level class, responsible for initializing and executing adaptation iterations. 
-As instances of Adaptation can be initialized and executed whenever, adaptations can dynamically be reconfigured with different arguments. No coupling exists between the player and task models and Adaptation and so, even if the number of players or tasks change, the module can be executed.
+As instances of Adaptation can be initialized and executed whenever, adaptations can dynamically be reconfigured with different arguments. No direct coupling exists between the player and task models and Adaptation and so, even if the number of players or tasks change, the module can be executed.
 
 # Constructor and Attributes
 
@@ -16,7 +16,7 @@ Adaptation()
 # Methods
 
 ```python 
-init(playerModelBridge, taskModelBridge, configsGenAlg, name): void
+init(playerModelBridge, taskModelBridge, name, configsGenAlg): void
 ```
 ### Description
 This module initializes the Adaptation, getting it ready for the execution of iterations.
@@ -27,50 +27,31 @@ This module initializes the Adaptation, getting it ready for the execution of it
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model |
 | taskModelBridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the tasks data model |
-| configsGenAlg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | ConfigsGenAlg() | The configurations (coalitions structure) generation algorithm to be used in the adaptation iterations |
-| name: string | <empty string> | A name for the Adaptation (for debug or if identification is needed) |
-
+| name: string | - | A name for the Adaptation (for debug or if identification is needed) |
+| configsGenAlg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | - | The configurations (coalitions structure) generation algorithm to be used in the adaptation iterations |
 # 
 
 ```python 
-getName(): string
-```
-### Description
-This method returns the name of the associated Adaptation instance.
-# 
-
-```python 
-iterate(currIteration): Dictionary { groups: int[][], profiles: InteractionsProfile[], avgStates: PlayerState[])
+iterate(): Dictionary { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], adaptedTaskId: int }
 ```
 ### Description
 This method triggers the beginning of a new iteration using the current Adaptation configuration.
-
-|Name: expected type| Default value | Description|
-|----------------------------------------------|-------------------------|------------------------------------------------------------|
-| currIteration: int | - | This iteration is the <currIteration>nth iteration |
 # 
 
-```python 
-organizePlayers(): Dictionary { groups: int[][], profiles: InteractionsProfile[], avgStates: PlayerState[])
-```
-### Description
-This method calls the configuration generation algorithm to return a new configuration.
-
-# 
 
 ```python 
-selectTask(bestConfigProfile, avgState): int
+selectTask(possibleTaskIds, bestConfigProfile, avgState): int
 ```
 ### Description
 This method selects a new task tailored to a group through its profile and average state. It returns the id of that task in the TaskModelBridge.
 
-
 |Name: expected type | Default value |  Description|
 |----------------------------------------------|--------------------------|-----------------------------------------------------------|
+| possibleTaskIds: int[] | - |  a list of possible tasks to choose |
 | bestConfigProfile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - |  the profile to consider |
 | avgState: PlayerState | - |  the average state to consider |
-
 # 
+
 
 # Example
 
