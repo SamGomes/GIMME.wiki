@@ -1,23 +1,53 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It is similar to SimpleConfigsGen, but uses a simulation function to calculate the next states of the players instead of using a [Regression Algorithm]. Can be seen as a derivative of SimpleConfigsGen.
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). Used for simulations. It is a derivative of [StochasticHillclimberConfigsGen](https://github.com/SamGomes/GIMME/wiki/StochasticHillclimberConfigsGen) that uses the real personality and evolution of the players instead of the predictions of [Regression Algorithms]().
 
 # Constructor and Attributes
 
 ### Constructor
 
 ```python 
-AccurateConfigsGen(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, preferredNumberOfPlayersPerGroup, fitnessWeights, simulationFunc)
+AccurateConfigsGen(playerModelBridge, interactionsProfileTemplate, simulationFunc, numberOfConfigChoices, preferredNumberOfPlayersPerGroup, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights)
 ```
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | simulationFunc: _function(playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge), profile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile), playerId: int)_ | - | A reference to the function which simulates new states for players |
 | numberOfConfigChoices: int | 100 | The number of configurations to generate, from where to choose the best one. |
 | qualityWeights: PlayerCharacteristics | (ability: 0.5, engagement: 0.5) | The importance given to each player characteristic when computing the quality of a configuration |
+| currIteration: int | 0 | The order number of the current iteration. |
 
 
 (No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
 
 
+
+
 # Methods
-(No additional methods besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
+
+```python 
+updateCurrIteration(currIteration: int): void
+```
+### Description
+Updates the current iteration value, which can be required to compute players' progress.
+# 
+
+```python 
+calcQuality(state: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)): float
+```
+### Description
+Computes the quality of a player state, between 0 and 1. A higher value means better quality.
+# 
+
+
+# Method Overrides
+```python 
+init(): void
+```
+### Description 
+Initializes currIteration to 0.
+#
+
+```python 
+organize(): int[][]
+```
+
