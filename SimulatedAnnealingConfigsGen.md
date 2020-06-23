@@ -30,7 +30,7 @@ SimulatedAnnealingConfigsGen(playerModelBridge, interactionsProfileTemplate, reg
 calcQuality(state: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)): float
 ```
 ### Description
-Computes the quality of a player state, between 0 and 1. A higher value means better quality.
+(Auxiliary) Computes the quality of a player state, between 0 and 1. A higher value means better quality.
 # 
 
 
