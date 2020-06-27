@@ -48,7 +48,7 @@ This method selects a new task tailored to a group through its profile and avera
 |Name: expected type | Default value |  Description|
 |----------------------------------------------|--------------------------|-----------------------------------------------------------|
 | possibleTaskIds: int[] | - |  a list of possible tasks to choose |
-| bestConfigProfile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - |  the profile to consider |
+| bestConfigProfile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - |  the profile of the group |
 | avgCharacteristics: PlayerCharacteristics | - |  the average characteristics of the group |
 # 
 
