@@ -1,3 +1,5 @@
+![PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/Images/PersonalityEstAlg.png)
+
 ExplorationPersonalityEstAlg is a personality estimation algorithm which values the exploration of the players' possible preferences.  
 
 # Constructor and Attributes
