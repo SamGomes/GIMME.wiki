@@ -31,3 +31,9 @@
 - [Model Bridges](https://github.com/SamGomes/GIMME/wiki/Model-Bridges)
 - [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge)
 - [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge)
+
+
+**Grid Trim**
+- [GridTrimAlg](https://github.com/SamGomes/GIMME/wiki/GridTrimAlg)
+- [AgeSortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/AgeSortGridTrimAlg)
+- [QualitySortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySortGridTrimAlg)
