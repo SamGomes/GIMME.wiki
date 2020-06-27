@@ -6,7 +6,7 @@ This class represents the learning state of a player. It couples data stored in 
 ### Constructor
 
 ```python 
-PlayerState(creationTime, profile, characteristics, dist): void
+PlayerState(creationTime: int, profile: InteractionsProfile, characteristics: PlayerCharacteristics, dist: int): void
 ```
 
 ### Attributes
