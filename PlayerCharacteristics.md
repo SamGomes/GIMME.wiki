@@ -5,7 +5,7 @@ This class stores the learning characteristics of a player.
 ### Constructor
 
 ```python 
-PlayerCharacteristics(ability, engagement): void
+PlayerCharacteristics(ability: int, engagement: int): void
 ```
 
 ### Attributes
