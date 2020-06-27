@@ -37,3 +37,4 @@
 - [GridTrimAlg](https://github.com/SamGomes/GIMME/wiki/GridTrimAlg)
 - [AgeSortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/AgeSortGridTrimAlg)
 - [QualitySortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySortGridTrimAlg)
+- [QualitySoftMaxGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySoftMaxGridTrimAlg)
