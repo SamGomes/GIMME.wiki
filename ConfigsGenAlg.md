@@ -56,13 +56,6 @@ Actually performs the group organization and returns a group configuration (or c
 ```python 
 updateMetrics( generatedConfig: int[][] ) : void
 ```
-### Description
-Updates groupSizeFreqs and configSizeFreqs.
-
-|Name: expected type| Default value | Description|
-|----------------------------------------------|-------------------------|------------------------------------------------------------|
-| generatedConfig: int[][] | - | The generated group organization |
-# 
 
 
 # Example
