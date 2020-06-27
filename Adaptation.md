@@ -40,7 +40,7 @@ This method triggers the beginning of a new iteration using the current Adaptati
 
 
 ```python 
-selectTask(possibleTaskIds, bestConfigProfile, avgState): int
+selectTask(possibleTaskIds, bestConfigProfile, avgCharacteristics): int
 ```
 ### Description
 This method selects a new task tailored to a group through its profile and average state. It returns the id of that task in the TaskModelBridge.
@@ -49,7 +49,7 @@ This method selects a new task tailored to a group through its profile and avera
 |----------------------------------------------|--------------------------|-----------------------------------------------------------|
 | possibleTaskIds: int[] | - |  a list of possible tasks to choose |
 | bestConfigProfile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - |  the profile to consider |
-| avgState: PlayerState | - |  the average state to consider |
+| avgCharacteristics: PlayerCharacteristics | - |  the average state to consider |
 # 
 
 
