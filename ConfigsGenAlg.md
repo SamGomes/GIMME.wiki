@@ -40,23 +40,26 @@ Abstract method to be used for resetting the configuration algorithm if data is 
 # 
 
 ```python 
-randomConfigGenerator(playerIds, minNumGroups, maxNumGroups): void
-```
-### Description
-Auxiliary method which generates a random group configuration.
-# 
-
-```python 
 organize(): int[][]
 ```
 ### Description
-Actually performs the group organization and returns a group configuration (or coalition structure).
+Abstract method to be used for performing group organization and returning a group configuration (or coalition structure).
+# 
+
+
+```python 
+randomConfigGenerator(playerIds, minNumGroups, maxNumGroups): void
+```
+### Description
+An auxiliary method which generates a random group configuration.
 # 
 
 ```python 
 updateMetrics( generatedConfig: int[][] ) : void
 ```
-
+### Description
+An auxiliary method to update group organization performance metrics.
+# 
 
 # Example
 
