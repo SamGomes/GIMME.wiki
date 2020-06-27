@@ -1,3 +1,5 @@
+![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
+
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of group organizations which optimizes the state of the players, inspired by the Stochastic Hillclimb local search. The optimization is naively performed per-iteration and minimal data is stored among iterations. This may entail sub-optimal convergence but it is a simple way to assure adaptation to dynamic environments.
 In each iteration, it uses a [PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/PersonalityEstAlg) to estimate all players' personalities, before averaging them for each group [InteractionProfile](https://github.com/SamGomes/GIMME/wiki/InteractionProfile). After computing the quality of different configurations, the algorithm selects the best.
 Described in our research as an adequate initial approach to explore.
