@@ -13,8 +13,9 @@ PlayerStateGrid(interactionsProfileTemplate: InteractionsProfile, gridTrimAlg: G
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| cells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[][] | - | Data structure which stores the past player states. Assumes the default value when omitted |
-| serializedCells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[] | - | Data structure which stores the past player states. Assumes the default value when omitted |
+| cells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[][] | - | Data structure which stores the past player states. |
+| interactionsProfileTemplate: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - | The template for creating new interactions profiles. |
+| gridTrimAlg: [GridTrimAlg](https://github.com/SamGomes/GIMME/wiki/GridTrimAlg) | - | Reference to an algorithm to trim the profiles in the grid. |
 | dimSpan: int | - | The dimensions needed to store the cells. |
 | numCells: int | 1 | The number of cells in the grid. |
 | serializedCells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[] | [] | Data structure which stores all of the past player states. Its use is internal and for better efficiency when calling getAllStates. |
