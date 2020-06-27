@@ -1,3 +1,5 @@
+![PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/Images/PersonalityEstAlg.png)
+
 PersonalityEstAlg is an abstract base class for the personality estimation algorithms. These algorithms are called to make predictions about the individual preferences of players while performing some of the group organization algorithms. 
 
 # Constructor and Attributes
