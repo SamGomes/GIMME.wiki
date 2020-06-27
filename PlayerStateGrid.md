@@ -6,16 +6,17 @@ This class represents the history of a player's learning states. Each data point
 ### Constructor
 
 ```python 
-PlayerStateGrid(numCells=1, maxProfilesPerCell=30,  cells=[[]*numCells]): void
+PlayerStateGrid(interactionsProfileTemplate: InteractionsProfile, gridTrimAlg: GridTrimAlg): void
 ```
 
 ### Attributes
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| cells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[][] | [[]*numCells] | Data structure which stores the past player states. Assumes the default value when ommited |
+| cells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[][] | - | Data structure which stores the past player states. Assumes the default value when omitted |
+| serializedCells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[] | - | Data structure which stores the past player states. Assumes the default value when omitted |
+| dimSpan: int | - | The dimensions needed to store the cells. |
 | numCells: int | 1 | The number of cells in the grid. |
-| maxProfilesPerCell: int | 30 | The maximum number of stored player states per cell.  |
 | serializedCells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[] | [] | Data structure which stores all of the past player states. Its use is internal and for better efficiency when calling getAllStates. |
 
 # Methods
