@@ -10,6 +10,8 @@ This program is part of a research project, as its iterations have been used as 
 
 [S. Gomes, J. Dias, and C. Martinho. In: IEEE Conference on Games (IEEE CoG 2019). Group Interactions Manager for Multiplayer sErious games.](https://ieeexplore.ieee.org/abstract/document/8847962)
 
+[S. Gomes, J. Dias, and C. Martinho. Recent features report pre-print. GIMME-Bootstrap: an Improved Group Manager for Collective Learning](https://drive.google.com/file/d/1Qa5Mccx_P4rPGLnM6NnZ9IXBemLdd3Zp/view?usp=sharing)
+
 [T. Alves, S. Gomes, J. Dias, and C. Martinho. In: IEEE Conference on Games (IEEE CoG 2020). The Influence of Reward on the Social Valence of Interactions.](https://ieee-cog.org/2020/papers/paper_61.pdf)
 
 
