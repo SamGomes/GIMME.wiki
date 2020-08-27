@@ -1,4 +1,4 @@
-# Welcome to GIMME's wiki pages!
+# Welcome to GIMME wiki pages!
 
 Here you can explore our group management program. In particular, this wiki includes documentation for the API and [Examples](https://github.com/SamGomes/GIMME/Examples) used to simulate and test the code. The system architecture is included [here](https://github.com/SamGomes/GIMME/wiki/Architecture). 
 The program and its examples are currently developed in Python and flexible enough to be further deployed in a full-scale system. This will currently involve installing this module. However, in the future we will also make the system available as a service accessed through a REST API.
