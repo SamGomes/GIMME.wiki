@@ -14,6 +14,6 @@ This program is part of a research project, as its iterations have inspired and 
 
 [T. Alves, S. Gomes, J. Dias, and C. Martinho. In: IEEE Conference on Games (IEEE CoG 2020). The Influence of Reward on the Social Valence of Interactions.](https://ieee-cog.org/2020/papers/paper_61.pdf)
 
-[S. Gomes, T. Alves, J. Dias, and C. Martinho. In: Videojogos 2020 - 12th International Conference on Videogame Sciences and Arts. Reward-Mediated Individual and Altruistic Behavior. (waiting for publishing, included pre-print)](https://arxiv.org/abs/2003.09648v2)
+[S. Gomes, T. Alves, J. Dias, and C. Martinho. In: Videojogos 2020 - 12th International Conference on Videogame Sciences and Arts. Reward-Mediated Individual and Altruistic Behavior. (waiting for publishing, included pre-print)](https://www.researchgate.net/publication/340078136_Reward-Mediated_Individual_and_Altruistic_Behavior)
 
 
