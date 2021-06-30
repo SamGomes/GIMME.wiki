@@ -83,7 +83,7 @@ Internal method used to generate a random individual.
 #
 
 ```python 
-randomProfileGenerator(): [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile)
+randomProfileGenerator(): InteractionsProfile
 ```
 ### Description
 Internal method used to generate a random profile.
