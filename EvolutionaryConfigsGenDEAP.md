@@ -3,12 +3,25 @@
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It uses the simple genetic algorithm implementation present in the [DEAP](https://github.com/deap/deap) library to optimize the generation of group configurations and preferences. 
 The big advantage of using this algorithm instead of the previous ones is that it does not exclusively explore new solutions, it also exploits the current ones. This allows it to perform slightly better than the other non-bootstrapped stochastic approaches.  
 
+_Note: This algorithm is still in development, and is not included in the main (master) branch._
 
 # Genetic Operators
 
+
+### Individual Representation
+An individual is represented using two attributes. A group configuration, and a set of InteractionProfiles (one for each group).
+
 ### Selection
+The currently used selection algorithm is the tools.selTournament implemented by [DEAP](https://github.com/deap/deap).
+
+
 ### Crossover
+The crossover operator works on two phases. 
+Firstly, two group configurations are merged in a similar fashion to the method used in the following research paper .
+Next, the InteractionProfiles of each group are combined together using the tools.cxBlend method implemented by [DEAP](https://github.com/deap/deap).
+
 ### Mutation
+
 
 # Constructor and Attributes
 
@@ -50,3 +63,5 @@ fitnessSort(): void
 Internal method used to sort the individuals of the population (group configurations and their profiles).
 
 (No more additional methods besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
+
+
