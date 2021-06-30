@@ -17,11 +17,13 @@ The currently used selection algorithm is the tools.selTournament implemented by
 
 ### Crossover
 The crossover operator works on two phases. 
-Firstly, two group configurations are merged in a similar fashion to the method used in the following research paper .
+Firstly, two group configurations are merged in a similar fashion to the method used in the following research [paper](https://www.sciencedirect.com/science/article/abs/pii/S0360131511002284).
 Next, the InteractionProfiles of each group are combined together using the tools.cxBlend method implemented by [DEAP](https://github.com/deap/deap).
 
 ### Mutation
-
+Similar to the crossover operator, the mutation uses two distinct phases. 
+For the group configuration, the mutation is performed as a crossover with a random configuration, with probability ```probOfMutationConfig```. 
+For the profiles, there is a 50\% chance of each dimension decreasing or increasing by a random amount (these changes are currently capped to 0.1). The mutation of each dimension of each profile is computed with a probability ```probOfMutationGIPs```.
 
 # Constructor and Attributes
 
