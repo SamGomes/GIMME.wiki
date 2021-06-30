@@ -14,8 +14,17 @@ An individual is represented using two attributes. A group configuration, and a 
 For example:
 ```python
 <Individual> ind = [ 
-   [[1,2,3,4],[5,6,7,8],[9,10,11,12],[13,14,15,16]], 
-   [<InteractionProfile: {0.86, 0.25}>, <InteractionProfile: {0.12, 0.54}>,<InteractionProfile: {0.50, 0.21}>,<InteractionProfile: {0.14, 0.97}>]
+   [
+    [1,2,3,4], 
+    [5,6,7,8], 
+    [9,10,11,12], 
+    [13,14,15,16]], 
+   [
+    <InteractionProfile: {0.86, 0.25}>, 
+    <InteractionProfile: {0.12, 0.54}>,
+    <InteractionProfile: {0.50, 0.21}>,
+    <InteractionProfile: {0.14, 0.97}>
+   ]
 ]
 ```
 
