@@ -53,11 +53,14 @@ probOfCross: float, probOfMutation: float, probOfMutationConfig: float, probOfMu
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | - | The regression algorithm used to predict new states from the existing ones |
-| numberOfConfigChoices: int | 100 | The number of configurations to generate, from where to choose the best one. |
-| fitnessWeights: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | PlayerCharacteristics(ability=0.5, engagement=0.5) | Weights to consider when calculating the quality of predicted group states (same function as _qualityWeights_ in other classes) |
-| numMutations: int | 4 | The number of allowed mutations whenever the mutation operator is selected |
-| probOfMutation: float | 0.1 | The probability of selecting the mutation operator |
-| numFitSurvivors: int | ⌈numberOfConfigChoices/2⌉ | The number of allowed survivors between iterations |
+| numberOfEvolutionsPerIteration: int | 50 | The number of genetic iterations to perform each time the GA is executed (```organize``` is called) |
+| initialPopulationSize: int | 200 | The number of individuals to generate before the first genetic iteration |
+| qualityWeights: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | PlayerCharacteristics(ability=0.5, engagement=0.5) | Weights to consider when calculating the quality of predicted group states (same function as _qualityWeights_ in other classes) |
+| probOfCross: float | 0.7 | The probability of selecting the cross operator |
+| probOfMutation: float | 1.0 (because of the values below) | The probability of selecting the mutation operator |
+| probOfMutationConfig: float | 0.05 | The probability of mutating the group configurations within the mutation operator |
+| probOfMutationGIPs: float | 0.05 | The probability of mutating the group profiles within the mutation operator |
+| numFitSurvivors: int | 10 | The number of allowed survivors between genetic iterations |
 
 (No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
 
