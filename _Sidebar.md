@@ -10,7 +10,7 @@
 - [StochasticHillclimberConfigsGen](https://github.com/SamGomes/GIMME/wiki/StochasticHillclimberConfigsGen)
 - [SimulatedAnnealingConfigsGen](https://github.com/SamGomes/GIMME/wiki/SimulatedAnnealingConfigsGen)
 - [AccurateConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGen)
-- [EvolutionaryConfigsGenDEAP](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGen)
+- [EvolutionaryConfigsGenDEAP](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenDEAP)
 
 **Personality Estimation**
 - [PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/PersonalityEstAlg)
