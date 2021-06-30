@@ -35,12 +35,12 @@ The currently used selection algorithm is the tools.selTournament implemented by
 ### Crossover
 The crossover operator works on two phases. 
 Firstly, two group configurations are merged in a similar fashion to the method used in the following research [paper](https://www.sciencedirect.com/science/article/abs/pii/S0360131511002284).
-Next, the InteractionProfiles of each group are combined together using the tools.cxBlend method implemented by [DEAP](https://github.com/deap/deap).
+Next, the profiles of each group are combined together using the tools.cxBlend method implemented by [DEAP](https://github.com/deap/deap).
 
 ### Mutation
 Similar to the crossover operator, the mutation uses two distinct phases. 
 For the group configuration, the mutation is performed as a crossover with a random configuration, with probability ```probOfMutationConfig```. 
-For the profiles, there is a 50\% chance of each dimension decreasing or increasing by a random amount (these changes are currently capped to 0.1). The mutation of each dimension of each profile is computed with a probability ```probOfMutationGIPs```.
+For the profiles, there is a 50\% chance of each dimension decreasing or increasing by a random amount (these changes are currently capped to 0.1). The mutation of each dimension of each profile is computed with probability ```probOfMutationGIPs```.
 
 
 ### Fitness Calculation
@@ -61,15 +61,17 @@ probOfCross: float, probOfMutation: float, probOfMutationConfig: float, probOfMu
 ### Attributes
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | - | The regression algorithm used to predict new states from the existing ones |
-| numberOfEvolutionsPerIteration: int | 50 | The number of genetic iterations to perform each time the GA is executed (```organize``` is called) |
-| initialPopulationSize: int | 200 | The number of individuals to generate before the first genetic iteration |
-| qualityWeights: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | PlayerCharacteristics(ability=0.5, engagement=0.5) | Weights to consider when calculating the quality of predicted group states (same function as _qualityWeights_ in other classes) |
-| probOfCross: float | 0.7 | The probability of selecting the cross operator |
-| probOfMutation: float | 1.0 (because of the values below) | The probability of selecting the mutation operator |
-| probOfMutationConfig: float | 0.05 | The probability of mutating the group configurations within the mutation operator |
-| probOfMutationGIPs: float | 0.05 | The probability of mutating the group profiles within the mutation operator |
-| numFitSurvivors: int | 10 | The number of allowed survivors between genetic iterations |
+| regAlg: [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) | - | The regression algorithm used to predict new states from the existing ones. |
+| numberOfEvolutionsPerIteration: int | 50 | The number of genetic iterations to perform each time the GA is executed (```organize``` is called). |
+| initialPopulationSize: int | 200 | The number of individuals to generate before the first genetic iteration. |
+| qualityWeights: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | PlayerCharacteristics(ability=0.5, engagement=0.5) | Weights to consider when calculating the quality of predicted group states (same function as _qualityWeights_ in other classes). |
+| probOfCross: float | 0.7 | The probability of selecting the cross operator. |
+| probOfMutation: float | 1.0 (because of the values below) | The probability of selecting the mutation operator. |
+| probOfMutationConfig: float | 0.05 | The probability of mutating the group configurations within the mutation operator. |
+| probOfMutationGIPs: float | 0.05 | The probability of mutating the group profiles within the mutation operator. |
+| numFitSurvivors: int | 10 | The number of allowed survivors between genetic iterations. |
+| pop: <Population> | - | The current population as represented by DEAP. |
+| hof: <Hall of Fame> | - | The current best solutions as represented by DEAP. |
 
 (No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
 
