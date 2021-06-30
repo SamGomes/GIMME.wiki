@@ -1,14 +1,24 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It uses an evolutionary algorithm to optimize the generation of group configurations.
-_Note: In development_
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It uses the simple genetic algorithm implementation present in the [DEAP](https://github.com/deap/deap) library to optimize the generation of group configurations and preferences. 
+The big advantage of using this algorithm instead of the previous ones is that it does not exclusively explore new solutions, it also exploits the current ones. This allows it to perform slightly better than the other non-bootstrapped stochastic approaches.  
+
+
+# Genetic Operators
+
+### Selection
+### Crossover
+### Mutation
 
 # Constructor and Attributes
 
 ### Constructor
 
 ```python 
-EvolutionaryConfigsGen(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, preferredNumberOfPlayersPerGroup, fitnessWeights, qualityWeights: PlayerState, regAlg: RegressionAlg, numMutations: int, numFitSurvivors: int, probOfMutation: float)
+EvolutionaryConfigsGenDEAP(playerModelBridge: PlayerModelBridge, interactionsProfileTemplate: InteractionsProfile, regAlg: RegressionAlg, 
+preferredNumberOfPlayersPerGroup: int, minNumberOfPlayersPerGroup: int, maxNumberOfPlayersPerGroup: int, qualityWeights: PlayerCharacteristics, 
+initialPopulationSize: int, numberOfEvolutionsPerIteration: int, 
+probOfCross: float, probOfMutation: float, probOfMutationConfig: float, probOfMutationGIPs: float, numFitSurvivors: int)
 ```
 
 ### Attributes
