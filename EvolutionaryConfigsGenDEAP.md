@@ -67,18 +67,51 @@ probOfCross: float, probOfMutation: float, probOfMutationConfig: float, probOfMu
 # Methods
 
 ```python 
-initPopulation(): void
+resetGenAlg(): void
 ```
 ### Description
-Internal method used to initialize the population (create random group configurations and profiles).
+Resets the population and current best solutions of the GA. Currently called before the GA execution in every ```organize```.
 
 #
 
 ```python 
-fitnessSort(): void
+randomIndividualGenerator(playerIds: list<int>, maxNumGroups: int, minNumGroups: int): <Individual>
 ```
 ### Description
-Internal method used to sort the individuals of the population (group configurations and their profiles).
+Internal method used to generate a random individual.
+
+#
+
+```python 
+randomProfileGenerator(): [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile)
+```
+### Description
+Internal method used to generate a random profile.
+
+#
+
+```python 
+cxGIMME(<Individual>, <Individual>): [<Individual>, <Individual>]
+```
+### Description
+Internal method implementing the crossover operator.
+
+
+#
+
+```python 
+mutGIMME(<Individual>): [<Individual>, <Individual>]
+```
+### Description
+Internal method implementing the mutation operator.
+
+#
+
+```python 
+calcFitness(<Individual>): [<Individual>, <Individual>]
+```
+### Description
+Internal method calculate an individual's fitness.
 
 (No more additional methods besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
 
