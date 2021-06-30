@@ -1,11 +1,12 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It uses the simple genetic algorithm implementation present in the [DEAP](https://github.com/deap/deap) library to optimize the generation of group configurations and preferences. 
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It uses the simple genetic algorithm (GA) implementation present in the [DEAP](https://github.com/deap/deap) library to optimize the generation of group configurations and preferences. 
+A summarized description of GAs is given in the following [website](https://www.geeksforgeeks.org/genetic-algorithms/).
 The big advantage of using this algorithm instead of the previous ones is that it does not exclusively explore new solutions, it also exploits the current ones. This allows it to perform slightly better than the other non-bootstrapped stochastic approaches.  
 
 _Note: This algorithm is still in development, and is not included in the main (master) branch._
 
-# Genetic Operators
+# GA Structures and Operators
 
 
 ### Individual Representation
