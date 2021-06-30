@@ -71,8 +71,8 @@ probOfCross: float, probOfMutation: float, probOfMutationConfig: float, probOfMu
 | probOfMutationConfig: float | 0.05 | The probability of mutating the group configurations within the mutation operator. |
 | probOfMutationGIPs: float | 0.05 | The probability of mutating the group profiles within the mutation operator. |
 | numFitSurvivors: int | 10 | The number of allowed survivors between genetic iterations. |
-| pop: <Population> | - | The current population as represented by DEAP. |
-| hof: <Hall of Fame> | - | The current best solutions as represented by DEAP. |
+| pop: \<Population\> | - | The current population as represented by DEAP. |
+| hof: \<Hall of Fame\> | - | The current best solutions as represented by DEAP. |
 
 (No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
 
@@ -112,7 +112,7 @@ Internal method implementing the crossover operator.
 #
 
 ```python 
-mutGIMME(<Individual>): [<Individual>, <Individual>]
+mutGIMME(<Individual>): [<Individual>]
 ```
 ### Description
 Internal method implementing the mutation operator.
@@ -120,7 +120,7 @@ Internal method implementing the mutation operator.
 #
 
 ```python 
-calcFitness(<Individual>): [<Individual>, <Individual>]
+calcFitness(<Individual>): void
 ```
 ### Description
 Internal method calculate an individual's fitness.
