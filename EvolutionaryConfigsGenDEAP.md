@@ -6,7 +6,7 @@ The big advantage of using this algorithm instead of the previous ones is that i
 
 _Note: This algorithm is still in development, and is not included in the main (master) branch._
 
-# GA Structures and Operators
+# Genetic Structures and Operators
 
 
 ### Individual Representation
