@@ -9,7 +9,15 @@ _Note: This algorithm is still in development, and is not included in the main (
 
 
 ### Individual Representation
-An individual is represented using two attributes. A group configuration, and a set of InteractionProfiles (one for each group).
+An individual is represented using two attributes. A group configuration, and a set of InteractionProfiles, one for each group.
+
+For example:
+```python
+ind = [ 
+   [[1,2,3,4],[5,6,7,8],[9,10,11,12],[13,14,15,16]], 
+   [<InteractionProfile: {0.86, 0.25}>, <InteractionProfile: {0.12, 0.54}>,<InteractionProfile: {0.50, 0.21}>,<InteractionProfile: {0.14, 0.97}>]
+]
+```
 
 ### Selection
 The currently used selection algorithm is the tools.selTournament implemented by [DEAP](https://github.com/deap/deap).
@@ -24,6 +32,11 @@ Next, the InteractionProfiles of each group are combined together using the tool
 Similar to the crossover operator, the mutation uses two distinct phases. 
 For the group configuration, the mutation is performed as a crossover with a random configuration, with probability ```probOfMutationConfig```. 
 For the profiles, there is a 50\% chance of each dimension decreasing or increasing by a random amount (these changes are currently capped to 0.1). The mutation of each dimension of each profile is computed with a probability ```probOfMutationGIPs```.
+
+
+### Fitness Calculation
+The fitness is computed as the sum of all ability increases and engagement values of all players, since the last iteration (weighted by ```qualityWeights```).
+
 
 # Constructor and Attributes
 
