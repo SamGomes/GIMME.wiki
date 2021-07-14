@@ -4,7 +4,7 @@ This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/
 A summarized description of GAs is given in the following [website](https://www.geeksforgeeks.org/genetic-algorithms/).
 The big advantage of using this algorithm instead of the previous ones is that it does not exclusively explore new solutions, it also exploits the current ones. This allows it to perform slightly better than the other non-bootstrapped stochastic approaches.  
 
-_Note: This algorithm is still in development, and is not included in the main (master) branch._
+_Note: This algorithm is still in development, and is not included in the main (master) branch yet. This description is a draft, and the current implementation may differ._
 
 # Genetic Structures and Operators
 
