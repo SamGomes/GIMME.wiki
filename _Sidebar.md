@@ -7,9 +7,10 @@
 **Configuration Generation**
 - [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
 - [RandomConfigsGen](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGen)
-- [StochasticHillclimberConfigsGen](https://github.com/SamGomes/GIMME/wiki/StochasticHillclimberConfigsGen)
-- [SimulatedAnnealingConfigsGen](https://github.com/SamGomes/GIMME/wiki/SimulatedAnnealingConfigsGen)
-- [AccurateConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGen)
+- Pure Random Search Variants:
+	- [PureRandomSearchConfigsGen](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGen)
+	- [AnnealedPRSConfigsGen](https://github.com/SamGomes/GIMME/wiki/AnnealedPRSConfigsGen)
+	- [AccurateConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGen)
 - [EvolutionaryConfigsGenDEAP](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenDEAP)
 
 **Personality Estimation**
