@@ -10,7 +10,7 @@ This algorithm may be more computationally efficient than the base PRS approach,
 ### Constructor
 
 ```python 
-SimulatedAnnealingConfigsGen(playerModelBridge, interactionsProfileTemplate, regAlg, persEstAlg, temperatureDecay, numberOfConfigChoices, preferredNumberOfPlayersPerGroup, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights)
+AnnealedPRSConfigsGen(playerModelBridge, interactionsProfileTemplate, regAlg, persEstAlg, temperatureDecay, numberOfConfigChoices, preferredNumberOfPlayersPerGroup, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights)
 ```
 
 ### Attributes
