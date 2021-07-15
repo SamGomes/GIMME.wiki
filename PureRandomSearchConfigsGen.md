@@ -17,7 +17,7 @@ As previously described, this may entail sub-optimal convergence but it is a sim
 ### Constructor
 
 ```python 
-StochasticHillclimberConfigsGen(playerModelBridge, interactionsProfileTemplate, regAlg, persEstAlg, numberOfConfigChoices, preferredNumberOfPlayersPerGroup, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights)
+PureRandomSearchConfigsGen(playerModelBridge, interactionsProfileTemplate, regAlg, persEstAlg, numberOfConfigChoices, preferredNumberOfPlayersPerGroup, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, qualityWeights)
 ```
 
 ### Attributes
