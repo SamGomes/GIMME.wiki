@@ -1,9 +1,9 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of group organizations which optimizes the state of the players, inspired by the Simulated Annealing local search. Sometimes, it acts like a Stochastic Hillclimber, and sometimes it delivers a random configuration. The frequency of solution randomness is decreased through time, through a temperature that starts with the value 1.0 and is to be decreased to 0.0 (the decay of the temperature per iteration is defined by the programmer). The optimization is naively performed per-iteration and minimal data is stored among iterations. This may entail sub-optimal convergence but it is a simple way to assure adaptation to dynamic environments.
-In each iteration, it uses a [PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/PersonalityEstAlg) to estimate all players' personalities, before averaging them for each group [InteractionProfile](https://github.com/SamGomes/GIMME/wiki/InteractionProfile). After computing the quality of different configurations, the algorithm selects the best.
-Described in our research as an adequate initial approach to explore.
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of group organizations which optimizes the state of the players, inspired by the Simulated Annealing local search. Sometimes, it acts like a [PureRandomSearchConfigsGen](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGen), and sometimes it delivers a random configuration without performing any search. The frequency of solution randomness is decreased through time, through a temperature that starts with the value 1.0 and is to be decreased to 0.0 (the decay of the temperature per iteration is defined by the programmer). 
 
+Just like in [PureRandomSearchConfigsGen](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGen), the optimization is naively performed per-iteration and minimal data is stored among iterations. This may entail sub-optimal convergence but it is a simple way to assure adaptation to dynamic environments. 
+This algorithm may be more computationally efficient than the base PRS approach, as initially it may frequently return without performing any optimization.
 
 # Constructor and Attributes
 
