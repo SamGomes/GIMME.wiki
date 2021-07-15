@@ -10,7 +10,7 @@
 - Pure Random Search Variants:
 	- [PureRandomSearchConfigsGen](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGen)
 	- [AnnealedPRSConfigsGen](https://github.com/SamGomes/GIMME/wiki/AnnealedPRSConfigsGen)
-	- [AccurateConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccurateConfigsGen)
+	- [AccuratePRSConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGen)
 - [EvolutionaryConfigsGenDEAP](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenDEAP)
 
 **Personality Estimation**
