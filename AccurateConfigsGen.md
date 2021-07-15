@@ -1,6 +1,6 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). Used for simulations. It is a derivative of [StochasticHillclimberConfigsGen](https://github.com/SamGomes/GIMME/wiki/StochasticHillclimberConfigsGen) that uses the real personality and evolution of the players instead of the predictions of [Regression Algorithms]().
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). Used mainly for the preliminary simulations testing different estimator parameters. It is a derivative of [PureRandomSearchConfigsGen](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGen) that uses the real preferences and evolution of the players instead of the predictions of [Regression Algorithms](https://github.com/SamGomes/GIMME/wiki/RegressionAlg).
 
 # Constructor and Attributes
 
