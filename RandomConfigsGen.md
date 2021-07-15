@@ -1,6 +1,6 @@
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of purely random group organizations. No optimization technique is used. Pure uniformly distributed randomness...
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of random group organizations. No optimization technique is used. Just uniformly distributed randomness...
 
 # Constructor and Attributes
 
