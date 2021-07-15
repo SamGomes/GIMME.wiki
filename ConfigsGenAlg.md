@@ -66,7 +66,25 @@ An auxiliary method to update group organization performance metrics.
 # Example
 
 ```python
-configsAlg = SimpleConfigsGen(playerBridge, regAlg = KNNRegression(playerBridge, 5), numberOfConfigChoices=100, preferredNumberOfPlayersPerGroup = 4, qualityWeights = PlayerCharacteristics(ability=0.5, engagement=0.5))
+
+regAlg = KNNRegression(playerModelBridge = playerBridge, numberOfNNs = 5)
+intProfTemplate2D = InteractionsProfile(dimensions = {"dim_0": 0, "dim_1": 0})
+
+configsAlg = PureRandomSearchConfigsGen(
+	playerModelBridge = playerBridge, 
+	interactionsProfileTemplate = intProfTemplate2D.generateCopy(), 
+	regAlg = regAlg, 
+	persEstAlg = ExplorationPreferencesEstAlg(
+		playerModelBridge = playerBridge, 
+		interactionsProfileTemplate = intProfTemplate2D.generateCopy(), 
+		regAlg = regAlg,
+		numTestedPlayerProfiles = numTestedPlayerProfilesInEst, 
+		qualityWeights = PlayerCharacteristics(ability=0.5, engagement=0.5)), 
+	numberOfConfigChoices = numberOfConfigChoices, 
+	preferredNumberOfPlayersPerGroup = preferredNumberOfPlayersPerGroup, 
+	qualityWeights = PlayerCharacteristics(ability=0.5, engagement=0.5)
+)
+
 print(configsAlg.organize())
 
 # Example return for a 10 player class: {'groups': [[6, 0, 2, 7], [1, 5, 4, 3], [9, 8]], 'profiles': 
