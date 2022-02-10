@@ -14,6 +14,8 @@ This program is part of a research project, as its iterations have inspired and 
 
 [T. Alves, S. Gomes, J. Dias, and C. Martinho. In: IEEE Conference on Games (IEEE CoG 2020). The Influence of Reward on the Social Valence of Interactions.](https://ieee-cog.org/2020/papers/paper_61.pdf)
 
-[S. Gomes, T. Alves, J. Dias, and C. Martinho. In: Videojogos 2020 - 12th International Conference on Videogame Sciences and Arts. Reward-Mediated Individual and Altruistic Behavior. (waiting for publishing, included pre-print)](https://www.researchgate.net/publication/340078136_Reward-Mediated_Individual_and_Altruistic_Behavior)
+[Gomes S., Alves T., Dias J., Martinho C. (2022) Reward-Mediated Individual and Altruistic Behavior. In: Videogame Sciences and Arts. VJ 2020. Communications in Computer and Information Science, vol 1531. Springer, Cham.](https://doi.org/10.1007/978-3-030-95305-8_7) 
+
+[Gomes S., Alves T., Dias J., Martinho C. (2022) Message Across: A word matching game for reward-based in-game behavior change. In: Videogame Sciences and Arts. VJ 2020.](http://videojogos2020.ipb.pt/docs/ProceedingsVJ2020.pdf)
 
 
