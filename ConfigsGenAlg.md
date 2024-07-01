@@ -145,7 +145,6 @@ An auxiliary method that generates a random group configuration.
 | playerIds: int[] | - | The IDs of the learners considered for group organization. |
 | minNumGroups: int | - | The minimum number of groups to form. |
 | maxNumGroups: int | - | The maximum number of groups to form. |
-# 
 
 ### Return
 |Expected type| Description|
