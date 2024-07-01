@@ -1,5 +1,3 @@
-# Adaptation
-
 ![Adaptation](https://github.com/SamGomes/GIMME/wiki/Images/Adaptation.drawio.png)
 
 ```Adaptation``` encapsulates all the functionalities of GIMME. It is the highest level class, responsible for initializing and executing adaptation iterations. 
