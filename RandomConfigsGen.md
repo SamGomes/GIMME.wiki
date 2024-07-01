@@ -6,7 +6,7 @@ This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/
 
 ### Constructor
 ```python 
-RandomConfigsGen(playerModelBridge: PlayerModelBridge,
+RandomConfigsGenAlg(playerModelBridge: PlayerModelBridge,
         interactionsProfileTemplate: InteractionsProfile,
         preferredNumberOfPlayersPerGroup: int,
         minNumberOfPlayersPerGroup: int,
