@@ -12,6 +12,15 @@ As instances of Adaptation can be initialized and executed whenever, adaptations
 ```python 
 + Adaptation()
 ```
+### Attributes
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the player data models. |
+| taskModelBridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the task data models. |
+| configsGenAlg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | - | The group formation (coalitions structure generation) algorithm to be used. |
+| name: string | - | A name for the Adaptation (for debug or if identification is needed). |
+# 
+
 
 # Methods
 ```python 
@@ -36,7 +45,7 @@ This method initializes the Adaptation, getting it ready for the execution of it
 # 
 
 ```python 
-+ iterate(): Dictionary { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }
++ iterate(): dict { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }
 ```
 ### Description
 This method triggers the beginning of a new iteration using the current Adaptation configuration.
@@ -45,7 +54,7 @@ This method triggers the beginning of a new iteration using the current Adaptati
 Returns a dictionary with the following entries:
 |Name: expected type| Description|
 |----------------------------------------------------------------|-----------------------------------------------------------------|
-| groups: int[][] | An array of groups, that are in turn represented as an array of IDs. |
+| groups: int[][] | An array of groups, with each group represented as an array of IDs. |
 | profiles: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile)[] | The profiles for each group, in the order that the groups appear in ```groups```. |
 | avgCharacteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics)[] | The average learning states of each group, in the order that the groups appear in ```groups```. |
 | tasks: int[] | The tasks assigned for each group, in the order that the groups appear in ```groups```. |

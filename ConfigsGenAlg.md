@@ -1,67 +1,164 @@
-![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
+# ConfigsGenAlg
 
-[ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) is an abstract base class for the group organization algorithms. These algorithms are usually called coalition structure generation algorithms.
-GIMME currently implements a few of them, such as: a purely random generator; an exploratory algorithm which does not save any information between iterations; a genetic driven approach (still to be fully implemented); etc...  
+![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.drawio.png)
+
+[ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) is an abstract class for the group organization algorithms. These algorithms are usually called coalition structure generation algorithms. 
+This class also manipulates learner constraints. Such constraints inform the system about learners that should be joined or separated. 
 
 _Note: Some of these approaches were renamed since the current master deployment._
+
+# Constraint Representation
+A constraint is represented by a dictionary ```{ players: int[], type: string {"JOINT","SEPARATE"} }``` with the following entries:
+|Name: expected type| Description| 
+|----------------------------------------------------------------|-----------------------------------------------------------------| 
+| players: int[] |The list of players that are associated to the constraint. | 
+| type: string {"JOINT","SEPARATE"} | The type of constraint. | 
 
 # Constructor and Attributes
 
 ### Constructor
 
 ```python 
-ConfigsGenAlg(numberOfConfigChoices, minNumberOfPlayersPerGroup, maxNumberOfPlayersPerGroup, preferredNumberOfPlayersPerGroup, fitnessWeights, regAlg)
++ ConfigsGenAlg(playerModelBridge: PlayerModelBridge,
+        interactionsProfileTemplate: InteractionsProfile,
+        taskModelBridge: TaskModelBridge,
+        preferredNumberOfPlayersPerGroup: int = None,
+        minNumberOfPlayersPerGroup: int = 2,
+        maxNumberOfPlayersPerGroup: int = 5,
+        jointPlayerConstraints: string = "",
+        separatedPlayerConstraints: string = ""): void
 ```
 
 ### Attributes
-
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model |
-| interactionsProfileTemplate: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - | A template for creating new profiles. The template acts as a facilitator to not only the number of interaction dimensions to be considered, but also their designations. |
-| preferredNumberOfPlayersPerGroup: int | None | A preferred group size to consider. When filled (=/= None), the configurations will try following a fixed group size (with the few smaller groups containing the remaining players) |
-| minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider |
-| maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider |
+| playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the players data model. |
+| interactionsProfileTemplate: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - | A template for creating interaction profiles. When creating interaction profiles, the template informs the system about the number of interaction dimensions to be considered as well as their designations. |
+| taskModelBridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the tasks data model. |
+| preferredNumberOfPlayersPerGroup: int | None | A preferred group size to consider. When filled (not ```None```), the configurations will try following a fixed group size. Whenever such cannot be achieved, the system distributes the remaining learners by the already formed groups. |
+| minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider. |
+| maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider. |
+| jointPlayerConstraints: string | - | A string informing the system about the learners that should be assigned to the same group. |
+| separatedPlayerConstraints: string | - | A string informing the system about the learners that should be assigned to different group.|
+| allPlayerConstraints: string | - | A string informing the system about all learner constraints.|
 
 
 # Methods
 
-
 ```python 
-init(): void
+# init(): void
 ```
 ### Description
-Abstract method to be used for initializing a configuration algorithm if data is stored between iterations.
+Abstract method to be used for initializing a configuration algorithm if data is stored between iterations. 
 # 
 
 ```python 
-reset(): void
+# reset(): void
 ```
 ### Description
-Abstract method to be used for resetting the configuration algorithm if data is stored between iterations.
+Abstract method to be used for resetting the configuration algorithm if data is stored between iterations. 
 # 
 
 ```python 
-organize(): int[][]
++ organize(): dict { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }
 ```
 ### Description
-Abstract method to be used for performing group organization and returning a group configuration (or coalition structure).
+Purely virtual method to be used for generating and returning a group configuration.
+
+### Return
+Returns a dictionary with the following entries:
+|Name: expected type| Description|
+|----------------------------------------------------------------|-----------------------------------------------------------------|
+| groups: int[][] | An array of groups, with each group represented as an array of IDs. |
+| profiles: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile)[] | The profiles for each group, in the order that the groups appear in ```groups```. |
+| avgCharacteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics)[] | The average learning states of each group, in the order that the groups appear in ```groups```. |
+| tasks: int[] | The tasks assigned for each group, in the order that the groups appear in ```groups```. |
+# 
+
+
+
+```python 
++ addJointPlayersConstraints(players: int[]): void
+```
+### Description
+Adds a constraint informing the system that the players in ```players``` should be assigned to the same group.
+
+
+### Parameters
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| players: int[] | - | The list of players that are associated to the constraint. |
 # 
 
 
 ```python 
-randomConfigGenerator(playerIds, minNumGroups, maxNumGroups): void
++ addSeparatedPlayersConstraints(players: int[]): void
 ```
 ### Description
-An auxiliary method which generates a random group configuration.
+Adds a constraint informing the system that the players in ```players``` should be assigned to different groups.
+
+
+
+### Parameters
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| players: int[] | - | The list of players that are associated to the constraint. |
 # 
 
+
 ```python 
-updateMetrics( generatedConfig: int[][] ) : void
++ resetPlayersConstraints(): void
+```
+### Description
+Removes all constraints from the system.
+
+
+```python 
++ getPlayerConstraints(): <constraint>[]
+```
+### Description
+retreives all current group formation constraints. See above for the representation of constraints.
+
+
+
+
+
+
+
+
+```python 
+# # randomConfigGenerator(playerIds: int[], minNumGroups: int, maxNumGroups: int): int[][]
+```
+### Description
+An auxiliary method that generates a random group configuration.
+
+### Return
+|Expected type| Description|
+|----------------------------------------------------------------|-----------------------------------------------------------------|
+| int[][] | An array of groups, with each group represented as an array of IDs. |
+# 
+
+
+
+```python 
+# verifyCoalitionValidity(config: int[][], playerJointRequirements: string[], playerSeparatedRequirements: string[], playersWithoutGroup: int[]): int[][]
 ```
 ### Description
 An auxiliary method to update group organization performance metrics.
+
+
+### Parameters
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| config: int[][] | - | . |
+| playerJointRequirements: string[] | - | . |
+| playerSeparatedRequirements: string[] | - | . |
+| playersWithoutGroup: int[] | - | . |
 # 
+
+
+
+
 
 # Example
 
@@ -87,7 +184,7 @@ configsAlg = PureRandomSearchConfigsGen(
 
 print(configsAlg.organize())
 
-# Example return for a 10 player class: {'groups': [[6, 0, 2, 7], [1, 5, 4, 3], [9, 8]], 'profiles': 
+# Example return for a 10 learner class: {'groups': [[6, 0, 2, 7], [1, 5, 4, 3], [9, 8]], 'profiles': 
 #[<InteractionsProfile.InteractionsProfile object at 0x7f426050bad0>, <InteractionsProfile.InteractionsProfile object 
 #at 0x7f426050bb10>, <InteractionsProfile.InteractionsProfile object at 0x7f426050bcd0>], 'avgStates': 
 #[<PlayerStructs.PlayerState object at 0x7f426050bb50>, <PlayerStructs.PlayerState object at 0x7f426050bc10>, 
