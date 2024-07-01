@@ -1,5 +1,3 @@
-# ConfigsGenAlg
-
 ![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.drawio.png)
 
 [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) is an abstract class for the group organization algorithms. These algorithms are usually called coalition structure generation algorithms. 
