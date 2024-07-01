@@ -38,22 +38,22 @@ A constraint is represented by a dictionary ```{ players: int[], type: string {"
 | preferredNumberOfPlayersPerGroup: int | None | A preferred group size to consider. When filled (not ```None```), the configurations will try following a fixed group size. Whenever such cannot be achieved, the system distributes the remaining learners by the already formed groups. |
 | minNumberOfPlayersPerGroup: int | 2 | The minimum group size to consider. |
 | maxNumberOfPlayersPerGroup: int | 5 | The maximum group size to consider. |
-| jointPlayerConstraints: string | - | A string informing the system about the learners that should be assigned to the same group. |
-| separatedPlayerConstraints: string | - | A string informing the system about the learners that should be assigned to different group.|
-| allPlayerConstraints: string | - | A string informing the system about all learner constraints.|
+| jointPlayerConstraints: int[][] | - | Informs the system about the learners that should be assigned to the same group. |
+| separatedPlayerConstraints: int[][] | - | Informs the system about the learners that should be assigned to different group.|
+| allPlayerConstraints: <constraint>[] | - | All learner constraints registered by the system (see above the representation of a constraint).|
 
 
 # Methods
 
 ```python 
-# init(): void
++ init(): void
 ```
 ### Description
 Abstract method to be used for initializing a configuration algorithm if data is stored between iterations. 
 # 
 
 ```python 
-# reset(): void
++ reset(): void
 ```
 ### Description
 Abstract method to be used for resetting the configuration algorithm if data is stored between iterations. 
@@ -63,7 +63,7 @@ Abstract method to be used for resetting the configuration algorithm if data is 
 + organize(): dict { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }
 ```
 ### Description
-Purely virtual method to be used for generating and returning a group configuration.
+Purely virtual method used to generate and return a group configuration.
 
 ### Return
 Returns a dictionary with the following entries:
@@ -81,13 +81,13 @@ Returns a dictionary with the following entries:
 + addJointPlayersConstraints(players: int[]): void
 ```
 ### Description
-Adds a constraint informing the system that the players in ```players``` should be assigned to the same group.
+Adds a constraint informing the system that the learners in ```players``` should be assigned to the same group.
 
 
 ### Parameters
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| players: int[] | - | The list of players that are associated to the constraint. |
+| players: int[] | - | The list of learner IDs that are associated to the constraint. |
 # 
 
 
@@ -95,15 +95,14 @@ Adds a constraint informing the system that the players in ```players``` should 
 + addSeparatedPlayersConstraints(players: int[]): void
 ```
 ### Description
-Adds a constraint informing the system that the players in ```players``` should be assigned to different groups.
-
-
+Adds a constraint informing the system that the learners in ```players``` should be assigned to different groups.
 
 ### Parameters
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| players: int[] | - | The list of players that are associated to the constraint. |
+| players: int[] | - | The list of learner IDs that are associated to the constraint. |
 # 
+
 
 
 ```python 
@@ -111,52 +110,50 @@ Adds a constraint informing the system that the players in ```players``` should 
 ```
 ### Description
 Removes all constraints from the system.
-
+#
 
 ```python 
 + getPlayerConstraints(): <constraint>[]
 ```
 ### Description
-retreives all current group formation constraints. See above for the representation of constraints.
+Retrieves all current group formation constraints. See above for the representation of constraints.
+#
 
+```python 
+# fromStringConstraintToList(constraints: string): <constraint>[]
+```
+### Description
+Converts a string to constraints as represented by the system (see above).
 
-
+### Parameters
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| constraints: string | - | The string to be parsed for constraints. |
+# 
 
 
 
 
 
 ```python 
-# # randomConfigGenerator(playerIds: int[], minNumGroups: int, maxNumGroups: int): int[][]
+# randomConfigGenerator(playerIds: int[], minNumGroups: int, maxNumGroups: int): int[][]
 ```
 ### Description
 An auxiliary method that generates a random group configuration.
+
+### Parameters
+|Name: expected type| Default value | Description|
+|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
+| playerIds: int[] | - | The IDs of the learners considered for group organization. |
+| minNumGroups: int | - | The minimum number of groups to form. |
+| maxNumGroups: int | - | The maximum number of groups to form. |
+# 
 
 ### Return
 |Expected type| Description|
 |----------------------------------------------------------------|-----------------------------------------------------------------|
 | int[][] | An array of groups, with each group represented as an array of IDs. |
 # 
-
-
-
-```python 
-# verifyCoalitionValidity(config: int[][], playerJointRequirements: string[], playerSeparatedRequirements: string[], playersWithoutGroup: int[]): int[][]
-```
-### Description
-An auxiliary method to update group organization performance metrics.
-
-
-### Parameters
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| config: int[][] | - | . |
-| playerJointRequirements: string[] | - | . |
-| playerSeparatedRequirements: string[] | - | . |
-| playersWithoutGroup: int[] | - | . |
-# 
-
-
 
 
 
