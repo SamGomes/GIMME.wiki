@@ -29,7 +29,7 @@
 - Pure Random Search Variants:
 	- [PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGenAlg)
 	- [AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGenAlg) _(legacy)_
-- [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenDEAP)
+- [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
 - [ODPIPConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ODPIPConfigsGenAlg) _(exact)_
 - [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg)
 
