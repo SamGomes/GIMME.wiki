@@ -19,4 +19,4 @@ RandomConfigsGenAlg(playerModelBridge: PlayerModelBridge,
 (No additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
 
 # Methods
-Overrides ```organize(): dict { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }```.
+Overrides ```organize()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)).
