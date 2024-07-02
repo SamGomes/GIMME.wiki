@@ -25,4 +25,4 @@ This class stores learning characteristics.
 + reset(): void
 ```
 ### Description
-Sets ```ability``` and ```engagement``` to 0.
+It sets ```ability``` and ```engagement``` to 0.
