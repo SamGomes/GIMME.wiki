@@ -6,14 +6,15 @@ This class defines an interaction preference profile. It includes some methods t
 ### Constructor
 
 ```python 
-+ InteractionsProfile(dimensions: object): void
++ InteractionsProfile(dimensions: dict): void
 ```
 
 ### Attributes
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| dimensions: object | {} | The dictionary of dimension keys to values. |
+| dimensions: dict | {} | The dictionary of dimension keys to values. |
+| dimensionality: int | {} | The number of dimensions of the profile. |
 
 
 # Methods
