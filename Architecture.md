@@ -1,4 +1,4 @@
-![GIMMECore](https://github.com/SamGomes/GIMME/wiki/Images/GIMMECore.png)
+![GIMMECore](https://github.com/SamGomes/GIMME/wiki/Images/Architecture.drawio.png)
 
 GIMME is divided in several sub-modules. The relations between them are illustrated above:
 the class [Adaptation](https://github.com/SamGomes/GIMME/wiki/Adaptation) uses [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) to select an adequate group organization in each call; [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) uses [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg) to predict new player states and evaluate the quality of a configuration; Finally, all submodules use the auxiliary structures [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile), [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics), [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) and [PlayerStateGrid](https://github.com/SamGomes/GIMME/wiki/PlayerStateGrid).
