@@ -1,6 +1,7 @@
-![ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ConfigsGenAlg.png)
+![AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/AccuratePRSConfigsGenAlg.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). Used mainly for the preliminary simulations testing different estimator parameters. It is a derivative of [PureRandomSearchConfigsGen](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGen) that uses the real preferences and evolution of the players instead of the predictions of [Regression Algorithms](https://github.com/SamGomes/GIMME/wiki/RegressionAlg).
+_(legacy)_
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). Used mainly for the preliminary simulations testing different estimator parameters. It is a derivative of [PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGenAlg) that uses the real preferences and evolution of the players instead of the predictions of [Quality Evaluation Algorithms](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg).
 
 # Constructor and Attributes
 
@@ -16,12 +17,6 @@ AccuratePRSConfigsGen(playerModelBridge, interactionsProfileTemplate, simulation
 | qualityWeights: PlayerCharacteristics | (ability: 0.5, engagement: 0.5) | The importance given to each player characteristic when computing the quality of a configuration |
 | currIteration: int | 0 | The order number of the current iteration. |
 
-
-(No more additional attributes besides the ones from the base class [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) )
-
-
-
-
 # Methods
 
 ```python 
@@ -32,22 +27,14 @@ Updates the current iteration value, which can be required to compute players' p
 # 
 
 ```python 
-calcQuality(state: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)): float
+calcQuality(state: PlayerState): float
 ```
 ### Description
 Computes the quality of a player state, between 0 and 1. A higher value means better quality.
-# 
-
-
-# Method Overrides
-```python 
-init(): void
-```
-### Description 
-Initializes currIteration to 0.
 #
 
-```python 
-organize(): int[][]
-```
+Overrides ```organize()``` and ```init()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)). 
+```init()``` initializes ```currIteration``` to 0.
+
+
 
