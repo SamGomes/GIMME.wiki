@@ -1,25 +1,28 @@
-![PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/Images/PlayerCharacteristics.png)
+![PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/Images/PlayerCharacteristics.drawio.png)
 
-This class stores the learning characteristics of a player.
+This class stores learning characteristics. 
 
 ### Constructor
 
 ```python 
-PlayerCharacteristics(ability: int, engagement: int): void
++ PlayerCharacteristics(ability=0,
+                        engagement=0, 
+                        group_diversity=0): void
 ```
 
 ### Attributes
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| ability: float | 0 | The ability of the player. Ranges between 0.0 and 1.0. |
-| engagement: float | 0 | The engagement of the player. Ranges between 0.0 and 1.0. |
+| ability: float | 0 | The ability of the learner defined between 0.0 and 1.0. |
+| engagement: float | 0 | The engagement of the learner defined between 0.0 and 1.0. |
+| group_diversity: float | 0 | _(optional)_ The diversity of the group the learner is in. |
 
 
 # Methods
 
 ```python 
-reset(): void
++ reset(): void
 ```
 ### Description
-Sets all characteristics to the default values.
+Sets ```ability``` and ```engagement``` to 0.
