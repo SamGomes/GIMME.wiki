@@ -4,25 +4,8 @@
 **Adaptation**
 - [Adaptation](https://github.com/SamGomes/GIMME/wiki/Adaptation)
 
-**Configuration Generation**
-- [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
-- [RandomConfigsGen](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGen)
-- Pure Random Search Variants:
-	- [PureRandomSearchConfigsGen](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGen)
-	- [AnnealedPRSConfigsGen](https://github.com/SamGomes/GIMME/wiki/AnnealedPRSConfigsGen)
-	- [AccuratePRSConfigsGen](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGen)
-- [EvolutionaryConfigsGenDEAP](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenDEAP)
 
-**Personality Estimation**
-- [PersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/PersonalityEstAlg)
-- [ExploitationPersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/ExploitationPersonalityEstAlg)
-- [ExplorationPersonalityEstAlg](https://github.com/SamGomes/GIMME/wiki/ExplorationPersonalityEstAlg)
-
-**Regression**
-- [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
-- [KNNRegression](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
-
-**Auxiliary Structs**
+**Auxiliary Structures**
 - [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile)
 - [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics)
 - [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)
@@ -33,9 +16,28 @@
 - [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge)
 - [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge)
 
-
 **Grid Trim**
 - [GridTrimAlg](https://github.com/SamGomes/GIMME/wiki/GridTrimAlg)
 - [AgeSortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/AgeSortGridTrimAlg)
 - [QualitySortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySortGridTrimAlg)
 - [QualitySoftMaxGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySoftMaxGridTrimAlg)
+
+
+**Group Configuration Generation**
+- [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
+- [RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
+- Pure Random Search Variants:
+	- [PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGenAlg)
+	- [AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGenAlg) _(legacy)_
+- [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenDEAP)
+- [ODPIPConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ODPIPConfigsGenAlg) _(exact)_
+- [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg)
+
+**Preferences Estimation**
+- [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg)
+- [ExploitationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExploitationPreferencesEstAlg)
+- [ExplorationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExplorationPreferencesEstAlg)
+
+**Regression**
+- [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
+- [KNNRegression](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
