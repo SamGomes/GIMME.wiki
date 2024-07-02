@@ -157,4 +157,5 @@ _(legacy)_ Internal method that calculates fitness in a way that makes the GA ap
 Prepares and calls the method ```selBest``` from DEAP.
 #
 
-
+Overrides ```organize()``` and ```reset()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)). 
+```reset()``` calls the internal ```resetGenAlg()```.
