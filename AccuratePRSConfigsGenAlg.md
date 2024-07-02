@@ -1,4 +1,4 @@
-![AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/AccuratePRSConfigsGenAlg.png)
+![AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/AccuratePRSConfigsGenAlg.drawio.png)
 
 _(legacy)_
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). Used mainly for the preliminary simulations testing different estimator parameters. It is a derivative of [PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGenAlg) that uses the real preferences and evolution of the players instead of the predictions of [Quality Evaluation Algorithms](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg).

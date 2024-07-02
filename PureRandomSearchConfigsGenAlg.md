@@ -1,4 +1,4 @@
-![PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/PureRandomSearchConfigsGenAlg.png)
+![PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/PureRandomSearchConfigsGenAlg.drawio.png)
 
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains a group formation procedure inspired by the Pure Random Search algorithm (see this [paper](https://pure.tue.nl/ws/portalfiles/portal/4396577/7101031.pdf) for more information about Pure Random Search). 
 The algorithm generates and tests the quality of ```numberOfConfigChoices``` different random configurations, and selects the best one. 

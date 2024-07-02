@@ -1,4 +1,4 @@
-![RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/RandomConfigsGenAlg.png)
+![RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/RandomConfigsGenAlg.drawio.png)
 
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of random group organizations. No optimization technique is used. Just uniformly distributed randomness...
 
