@@ -1,5 +1,4 @@
-![PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/Images/PlayerModelBridge.drawio.png)
-![TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/Images/TaskModelBridge.drawio.png)
+![ModelBridges](https://github.com/SamGomes/GIMME/wiki/Images/ModelBridges.drawio.png)
 
 The model bridges allow more flexible use of GIMME by decoupling the algorithms and storage structures.  
 Two abstract data bridges (acting as interfaces) are currently implemented: the [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) and [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge). In order to develop custom database connections, the user only has to create concrete classes extending these interfaces. Note that these bridges only define methods called upon the execution of the framework. Additional methods to, e.g., save or remove players or tasks can be defined at the programmer's will in concrete subclasses. 
