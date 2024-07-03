@@ -1,6 +1,6 @@
 ![PlayerPersonality](https://github.com/SamGomes/GIMME/wiki/Images/PlayerPersonality.drawio.png)
 
-Abstract class that represents the inherent preference of a subject through their personality. Different personality models can be implemented as subclasses. 
+PlayerPersonality is an abstract class that represents the inherent preference of a subject through their personality. Different personality models can be implemented as subclasses. 
 
 ### Constructor
 
