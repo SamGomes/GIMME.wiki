@@ -1,6 +1,6 @@
-![TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/Images/TaskModelBridge.png)
+![TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/Images/TaskModelBridge.drawio.png)
 
-The task model bridge connects the execution of the GIMME processes to the task data storage. After creating a child class, a user is required to implement several methods so that the algorithms can fetch the needed data.
+The task model bridge connects the execution of the GIMME processes to the task data storage. After creating a child class, the programmer is required to implement several methods so that the algorithms can fetch task data.
 
 
 # Constructor and Attributes
@@ -8,53 +8,69 @@ The task model bridge connects the execution of the GIMME processes to the task 
 ### Constructor
 
 ```python 
-TaskModelBridge()
++ TaskModelBridge(): void
 ```
 
 # Methods
 
 ```python 
-getAllTaskIds(): int[]
++ getAllTaskIds(): int[]
 ```
 ### Description
-Called by GIMME whenever a list of all task ids are needed. Must return an int[].
+A method called whenever a list of all task ids are needed. Must return an int[].
 
 
 ```python 
-getTaskInteractionsProfile(taskId): InteractionsProfile
++ getTaskInteractionsProfile(taskId: int): InteractionsProfile
 ```
 ### Description
-Called by GIMME whenever the InteractionsProfile of a certain task is needed. Must return an InteractionsProfile.
+A method called whenever the InteractionsProfile of a certain task is needed. Must return an InteractionsProfile.
+#
 
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the task to consider. |
+```python 
++ getMinTaskRequiredAbility(taskId: int): decimal
+```
+### Description
+A method called whenever an estimation for the difficulty percentage of the task is needed. Must return an float.
+#
+
+```python 
++ getMinTaskDuration(taskId: int): Date
+```
+### Description
+A method called whenever an estimation for the duration of the task is needed. Must return a Date.
+#
+
+```python 
++ getTaskInitDate(taskId: int): Date
+```
+### Description
+A method called whenever the initial date of a task is needed. Must return a Date.
+#
 
 
 ```python 
-getMinTaskRequiredAbility(taskId): float
++ getTaskFinalDate(taskId: int): Date
 ```
 ### Description
-Called by GIMME whenever an estimation for the difficulty percentage of the task is needed. Must return an float.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the task to consider. |
+A method called whenever the final date of a task is needed. Must return a Date.
+#
 
 
 ```python 
-getMinTaskDuration(taskId): Date
++ getTaskDifficultyWeight(taskId: int): decimal {0.0..1.0}
 ```
 ### Description
-Called by GIMME whenever an estimation for the duration of the task is needed. Must return a Date.
+A method called to find the importance given to the difficulty when selecting a task. Must return a decimal number ranged between 0.0 and 1.0.
+#
 
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the task to consider. |
 
+```python 
++ getTaskProfileWeight(taskId: int): decimal {0.0..1.0}
+```
+### Description
+A method called to find the importance given to the interaction profile when selecting a task. Must return a decimal number ranged between 0.0 and 1.0.
+#
 
 # Example
 
