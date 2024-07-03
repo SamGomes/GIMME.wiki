@@ -9,7 +9,10 @@
 - [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile)
 - [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics)
 - [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)
-- [PlayerStateGrid](https://github.com/SamGomes/GIMME/wiki/PlayerStateGrid)
+- Personality (Inherent Preference):
+	- [PlayerPersonality](https://github.com/SamGomes/GIMME/wiki/PlayerPersonality)
+	- [PersonalityMBTI](https://github.com/SamGomes/GIMME/wiki/PersonalityMBTI)
+- [PlayerStatesDataFrame](https://github.com/SamGomes/GIMME/wiki/PlayerStatesDataFrame)
 
 **Model Bridges**
 - [Model Bridges](https://github.com/SamGomes/GIMME/wiki/Model-Bridges)
