@@ -17,21 +17,21 @@ Abstract class that represents the inherent preference of a subject through thei
 # Methods
 
 ```python 
-_(virtual)_ + getPersonalityString(): string
++ getPersonalityString(): string
 ```
 ### Description
-It returns a textual representation of the personality profile.
+_(virtual)_ It returns a textual representation of the personality profile.
 #
 
 ```python 
-_(virtual)_ + getPairPersonalityDiversity(other: PlayerPersonality): decimal
++ getPairPersonalityDiversity(other: PlayerPersonality): decimal
 ```
 ### Description
-It determines the difference between two personality profiles. In the concrete implementations, ```other``` type should match the caller and the returned value should be normalized: from 0 (no difference) to 1 (max difference).
+_(virtual)_ It determines the difference between two personality profiles. In the concrete implementations, ```other``` type should match the caller and the returned value should be normalized: from 0 (no difference) to 1 (max difference).
 #
 
 ```python 
-_(virtual)_ + getTeamPersonalityDiversity(players: PlayerPersonality[]): decimal
++ getTeamPersonalityDiversity(players: PlayerPersonality[]): decimal
 ```
 ### Description
-It calculates a group diversity value. In the concrete implementations, the type of each member of ```players``` should match the caller and the returned value should be normalized: from 0 (no difference) to 1 (max difference).
+_(virtual)_ It calculates a group diversity value. In the concrete implementations, the type of each member of ```players``` should match the caller and the returned value should be normalized: from 0 (no difference) to 1 (max difference).
