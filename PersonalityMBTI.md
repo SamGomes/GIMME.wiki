@@ -32,8 +32,9 @@ It sets the values of each attribute. If the letters are passed in lower case, t
 ```
 ### Description
 It returns a list containing the four MBTI letters.
+#
 
-Overrides ```getPersonalityString```, ```getPairPersonalityDiversity```, and ```getTeamPersonalityDiversity``` (see [PlayerPersonality](https://github.com/SamGomes/GIMME/wiki/PlayerPersonality)): 
+This class overrides ```getPersonalityString```, ```getPairPersonalityDiversity```, and ```getTeamPersonalityDiversity``` (see [PlayerPersonality](https://github.com/SamGomes/GIMME/wiki/PlayerPersonality)): 
 
 ```python 
 + getPersonalityString(): string
