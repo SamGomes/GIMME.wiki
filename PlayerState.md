@@ -32,7 +32,7 @@ _*Although stateType is an integer and can be extended to include other categori
 # Methods
 
 ```python 
-reset(): void
++ reset(): PlayerState
 ```
 ### Description
-Sets all attributes to their default values.
+Sets all attributes to their default values, and then returns the updated caller instance.
