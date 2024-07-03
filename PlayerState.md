@@ -1,6 +1,6 @@
 ![PlayerState](https://github.com/SamGomes/GIMME/wiki/Images/PlayerState.drawio.png)
 
-This class represents the learning state of a subject. It couples data stored in [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) to other dynamic adaptation variables such as the current incentivized profile.
+This class represents the learning state of a subject. It couples data stored in [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) to other dynamic adaptation variables, such as the current incentivized profile.
 
 ### Constructor
 
@@ -35,4 +35,4 @@ _*Although stateType is an integer and can be extended to include other categori
 + reset(): PlayerState
 ```
 ### Description
-Sets all attributes to their default values, and then returns the updated caller instance.
+It sets all attributes to their default values and then returns the updated caller instance.
