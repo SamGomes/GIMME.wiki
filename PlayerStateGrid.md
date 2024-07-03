@@ -1,50 +1,59 @@
-![PlayerStateGrid](https://github.com/SamGomes/GIMME/wiki/Images/PlayerStateGrid.png)
+![PlayerStatesDataFrame](https://github.com/SamGomes/GIMME/wiki/Images/PlayerStatesDataFrame.drawio.png)
 
-This class represents the history of a player's learning states. Each data point can be either the player state or the increases observed from a previous state, depending on the implementation. It couples data stored as [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) to current adaptation variables such as the current incentivized profile.
+This class stores and manages the learning states of a subject. In particular, it uses a [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/PlayerDataTrimAlg) to choose what data to keep/discard when a new state is received. 
 
 
 ### Constructor
 
 ```python 
-PlayerStateGrid(interactionsProfileTemplate: InteractionsProfile, gridTrimAlg: GridTrimAlg): void
++ PlayerStatesDataFrame(interactionsProfileTemplate: InteractionsProfile,
+                        trimAlg: PlayerDataTrimAlg,
+                        states: PlayerState[] = []): void
 ```
 
 ### Attributes
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| cells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[][] | - | Data structure which stores the past player states. |
+| states: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[] | [] | Data structure that stores the past player states. |
 | interactionsProfileTemplate: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - | The template for creating new interactions profiles. |
-| gridTrimAlg: [GridTrimAlg](https://github.com/SamGomes/GIMME/wiki/GridTrimAlg) | - | Reference to an algorithm to trim the profiles in the grid. |
-| dimSpan: int | - | The dimensions needed to store the cells. |
-| numCells: int | 1 | The number of cells in the grid. |
-| serializedCells: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState)[] | [] | Data structure which stores all of the past player states. Its use is internal and for better efficiency when calling getAllStates. |
+| trimAlg: [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/PlayerDataTrimAlg) | - | Reference to an algorithm to trim the entries in ```states```. |
+| _(auto,auxiliary)_ flatProfiles: decimal[][] | [] | List of all stored profiles after being flattened. |
+| _(auto,auxiliary)_ flatAbilities: decimal[] | [] | List of all stored ability values. |
+| _(auto,auxiliary)_ flatEngagements: decimal[] | [] | List of all stored engagement values. |
 
 # Methods
 
 ```python 
-reset(): void
++ reset(): void
 ```
 ### Description
-Sets all characteristics to the default values.
-
+Sets all attributes to their default values.
 #
 
 ```python 
-pushToGrid(playerState: PlayerState): void
++ pushToDataFrame(playerState: PlayerState): void
 ```
 ### Description
-Adds a new datapoint to the player grid.
-
-
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerState: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | - | The datapoint to add to the grid. |
-
+Adds a new ```playerState``` datapoint to the states and updates all auxiliary structures. The states are trimmed using ```trimAlg``` (see above). 
 #
 
 ```python 
-getAllStates(): PlayerState[]
++ getAllStates(): PlayerState[]
 ```
 ### Description
-Returns all current stored datapoints.
+Returns all stored datapoints.
+#
+
+```python 
++ getAllStatesFlattened(): dict{'profiles':decimal[][],'abilities':decimal[],'engagements':decimal[]}
+```
+### Description
+Returns all stored datapoints as a dictionary containing their flat representations.
+#
+
+```python 
++ getNumStates(): int
+```
+### Description
+Returns the number of stored datapoints (length of ```states```).
