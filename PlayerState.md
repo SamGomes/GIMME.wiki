@@ -1,63 +1,38 @@
-![PlayerState](https://github.com/SamGomes/GIMME/wiki/Images/PlayerState.png)
+![PlayerState](https://github.com/SamGomes/GIMME/wiki/Images/PlayerState.drawio.png)
 
-This class represents the learning state of a player. It couples data stored in PlayerCharacteristics to current adaptation variables such as the current incentivized profile.
-
+This class represents the learning state of a subject. It couples data stored in [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) to other dynamic adaptation variables such as the current incentivized profile.
 
 ### Constructor
 
 ```python 
-PlayerState(creationTime: int, profile: InteractionsProfile, characteristics: PlayerCharacteristics, dist: int): void
++ PlayerState(stateType: int = 1, 
+              profile: InteractionsProfile = InteractionsProfile(), 
+              characteristics: PlayerCharacteristics = PlayerCharacteristics(), 
+              dist: decimal = -1, 
+              quality: decimal = -1,
+              group: int[] = [],
+              tasks: int[] = []): void
 ```
 
 ### Attributes
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| creationTime: Time | current time | Timestep representing the time when the instance was created. |
-| profile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | 0.0 | The current incentivized profile. |
-| characteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | 0.0 | The current characteristics of the player.  |
-| dist: float | 0.0 | Used as an auxiliary variable to store the distance between other profiled PlayerState. |
+| _(auto)_ creationTime: Time | current time | The time when the instance was created. |
+| stateType: int* | 1 | Informs if this state corresponds to a simulated state or a real state. |
+| profile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | InteractionsProfile() | The [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) that was being promoted in the creation of this instance. |
+| characteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | PlayerCharacteristics() | The characteristics of the player at the time that this instance was created.  |
+| _(auxiliary)_ dist: decimal | -1.0 | Used to store the distance between other profiled PlayerState. |
+| _(auxiliary)_ quality: decimal | -1.0 | Used to store the quality of the state as measured by a [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg). |
+| _(auxiliary)_ group: int[] | [] | Used to store the learner's group at the instance creation time. |
+| _(auxiliary)_ tasks: int[] | [] | Used to store the learner's assigned tasks at the instance creation time. |
 
+_*Although stateType is an integer and can be extended to include other categories, it is treated as a boolean, having two values {0:Simulated, 1:Real}._    
 
 # Methods
-
-```python 
-distanceBetween(profileToTest): float
-```
-### Description
-Calculates the euclidean distance between this and other profile.
-
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
-
-#
-```python 
-sqrDistanceBetween(profileToTest): float
-```
-### Description
-Calculates the squared euclidean distance between this and other profile.
-
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
-
-
-#
-```python 
-normalizedDistanceBetween(profileToTest): float
-```
-### Description
-Calculates the normalized euclidean distance between this and other profile.
-
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| profileToTest: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | -| The other profile to compare |
-
-#
 
 ```python 
 reset(): void
 ```
 ### Description
-Sets all characteristics to the default values.
+Sets all attributes to their default values.
