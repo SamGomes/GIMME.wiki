@@ -1,6 +1,6 @@
-![PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/Images/PlayerModelBridge.png)
+![PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/Images/PlayerModelBridge.drawio.png)
 
-The player model bridge connects the execution of the GIMME processes to the player data storage. After creating a child class, a user is required to implement several methods so that the algorithms can fetch the needed data.
+The player model bridge connects the execution of the GIMME processes to the player data storage. After creating a child class, a user is required to implement several methods so that the algorithms of the framework can fetch and save data.
 
 
 # Constructor and Attributes
@@ -8,164 +8,95 @@ The player model bridge connects the execution of the GIMME processes to the pla
 ### Constructor
 
 ```python 
-PlayerModelBridge()
++ PlayerModelBridge(): void
 ```
 
 # Methods
-
 ```python 
-resetPlayer(playerId): void
++ resetPlayer(playerId: int): void
 ```
 ### Description
-Called by GIMME whenever a player needs to be reset to original structure values.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-
+A method called whenever a learner needs to be reset to original structure values.
 #
 
 ```python 
-getAllPlayerIds(): int[]
++ getAllPlayerIds(): int[]
 ```
 ### Description
-Called by GIMME whenever a list of all player ids is needed. Must return an int[]
-
-
+A method called whenever a list of all learner ids is needed. Must return an int[]
 #
 
 ```python 
-getPlayerName(playerId): string
++ getPlayerName(playerId: int): string
 ```
 ### Description
-Called by GIMME whenever a players' name is needed instead of an id. Must return a string.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-
-#
-```python 
-getPlayerCurrState(playerId): PlayerState
-```
-### Description
-Called by GIMME whenever the current PlayerState is needed. Must return a PlayerState instance (which can be created from data fetched in the data structure or stored directly).
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-
+A method called whenever a learner's name is needed instead of an id. Must return a string.
 #
 
 ```python 
-getPlayerCurrCharacteristics(playerId): PlayerCharacteristics
++ getPlayerCurrState(playerId: int): PlayerState
 ```
 ### Description
-Called by GIMME whenever the current PlayerCharacteristics is needed. Must return a PlayerCharacteristics instance (which can be created from data fetched in the data structure or stored directly).
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-
+A method called whenever the latest PlayerState of a learner is needed. Must return a PlayerState instance (which can be created from data fetched in the data structure or stored directly). 
 #
 
 ```python 
-getPlayerStateGrid(playerId): PlayerStateGrid
++ getPlayerCurrCharacteristics(playerId: int): PlayerCharacteristics
 ```
 ### Description
-Called by GIMME whenever the history of a player is needed. Must return a PlayerStateGrid (which can be created from data fetched in the data structure or stored directly).
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-
+A method called whenever the current PlayerCharacteristics is needed. Must return a PlayerCharacteristics instance (which can be created from data fetched in the data structure or stored directly).
 #
 
 ```python 
-getPlayerPersonality(playerId): InteractionsProfile
++ getPlayerStatesDataFrame(playerId: int): PlayerStatesDataFrame
 ```
 ### Description
-Called by GIMME whenever it wants to know the preference a player has for a specific profile. Must return an InteractionsProfile (which can be created from data fetched in the data structure or stored directly).
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-
-#
-
-```python 
-setPlayerPersonality(playerId, personality): void
-```
-### Description
-Called to save the preference a player has for a specific profile.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. 
-| personality: PlayerCharacteristics | - | The preference to save. |
-
+A method called whenever the history of a player is needed. Must return a PlayerStatesDataFrame (which can be created from data fetched in the data structure or stored directly).
 #
 
 
 ```python 
-setPlayerCharacteristics(playerId, characteristics): void
++ getPlayerPreferencesEst(playerId: int): InteractionsProfile
 ```
 ### Description
-Called to set the characteristics of a player without saving in the history.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. 
-| characteristics: PlayerCharacteristics | - | The characteristics to save. |
-
+A method called whenever the estimated preference of a player is needed. Must return an InteractionsProfile (which can be created from data fetched in the data structure or stored directly).
 #
 
 
 ```python 
-setPlayerProfile(playerId, profile): void
++ setAndSavePlayerStateToDataFrame(playerId: int, increases: PlayerCharacteristics, newState: PlayerState): void
 ```
 ### Description
-Called to set the profile of a player without saving in the history.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. 
-| profile: InteractionsProfile | - | The profile to save. |
-
+A method called to update and save a PlayerState to the storage entry of a player.
 #
 
 
 ```python 
-setAndSavePlayerStateToGrid(playerId, increases, newState): void
++ setPlayerPreferencesEst(playerId: int, preferences: InteractionsProfile): void
 ```
 ### Description
-Called by GIMME whenever a PlayerState needs to be stored in the history of the player with id playerId.
-
-### Attributes
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerId: int | - | The id of the player to consider. |
-| increases: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - | [for efficiency] Increases from last state. |
-| newState: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | - | The new player state to store. |
-
+A method called to save an estimation of the preference profile of a player.
 #
 
 
+```python 
++ setPlayerCharacteristics(playerId: int, characteristics: PlayerCharacteristics): void
+```
+### Description
+A method called to set the PlayerCharacteristics of a player.
+#
+
+
+```python 
++ setPlayerProfile(playerId: int, profile: InteractionsProfile): void
+```
+### Description
+A method called to set the current profile of a player.
+#
 
 
 # Example
-
 ```python
-
 #custom player bridge which adds other auxiliary methods to the interface methods
 class CustomPlayerModelBridge(PlayerModelBridge):
 	def __init__(self, players):
