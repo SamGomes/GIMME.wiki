@@ -14,18 +14,13 @@ This class is a child of [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/w
 | maxNumModelElements: int | - | The maximum number of states in the trimmed list. |
 
 
-(No more additional attributes besides the ones from the base class [GridTrimAlg](https://github.com/SamGomes/GIMME/wiki/GridTrimAlg) )
-
-
-
-
 # Methods
 
 ```python 
 - creationTimeSort(elem: PlayerState)
 ```
 ### Description
-(Auxiliary) comparer to sort a list by age.
+(auxiliary) Comparer to sort a list by age.
 # 
 
 
