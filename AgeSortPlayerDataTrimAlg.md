@@ -24,5 +24,5 @@ This class is a child of [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/w
 # 
 
 
-Overrides ```trimmedList(pastModelIncs: PlayerState[]): PlayerState[]```.
+Overrides ```trimmedList(pastModelIncs: PlayerState[]): PlayerState[]``` (see [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/PlayerDataTrimAlg)).
 
