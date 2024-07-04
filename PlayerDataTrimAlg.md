@@ -6,13 +6,13 @@ PlayerDataTrimAlg is an abstract base class for the algorithms responsible for m
 # Constructor
 
 ```python 
-PlayerDataTrimAlg(): void
++ PlayerDataTrimAlg(): void
 ```
 
 # Methods
 
 ```python 
-trimmedList(pastModelIncs: PlayerState[]): PlayerState[][]
++ trimmedList(pastModelIncs: PlayerState[]): PlayerState[][]
 ```
 ### Description
-Trims the list of player states passed as input and returns a list containing the updated ```pastModelIncs``` in the first position and the removed element(s) in the second position.
+_(abstract)_ Trims the list of player states passed as input and returns a list containing the updated ```pastModelIncs``` in the first position and the removed element(s) in the second position.
