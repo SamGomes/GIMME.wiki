@@ -17,7 +17,7 @@ PreferencesEstAlg is an abstract base class for the algorithms estimating player
 
 # Methods
 ```python 
-updateEstimates(): void
++ updateEstimates(): void
 ```
 ### Description
 _(abstract)_ Updates the preference estimates of all players, directly accessing their storage.
