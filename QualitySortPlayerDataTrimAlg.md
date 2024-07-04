@@ -22,24 +22,24 @@ This class is a child of [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/w
 # Methods
 
 ```python 
-- qSort(elem: PlayerState)
++ considerStateResidue(accStateResidue: bool): void
+```
+### Description
+Sets the `accStateResidue` flag.
+# 
+
+```python 
+- qSort(elem: PlayerState): decimal
 ```
 ### Description
 Comparer to sort a list by quality.
 # 
 
 ```python 
-- calcQuality(state: PlayerState): float
+- calcQuality(state: PlayerState): decimal
 ```
 ### Description
 Computes the quality of a player state, between 0 and 1. A higher value means better quality.
-# 
-
-```python 
-+ considerStateResidue(accStateResidue: bool): void
-```
-### Description
-Sets the `accStateResidue` flag.
 # 
 
 
