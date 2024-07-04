@@ -1,4 +1,3 @@
-# API
 **[Code Architecture](https://github.com/SamGomes/GIMME/wiki/Architecture)**
 
 **Adaptation**
