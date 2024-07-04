@@ -1,6 +1,6 @@
 ![PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/Images/PlayerDataTrimAlg.drawio.png)
 
-PlayerDataTrimAlg is an abstract base class for the algorithms responsible for managing the states (datapoints) of a [PlayerStateGrid](). The algorithm uses the method ```trimmedList''' for this purpose.
+PlayerDataTrimAlg is an abstract base class for the algorithms responsible for managing the states (datapoints) of a [PlayerStatesDataFrame](https://github.com/SamGomes/GIMME/wiki/PlayerStatesDataFrame). The algorithm uses the method ```trimmedList''' for this purpose.
 
 
 # Constructor
