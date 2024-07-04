@@ -19,11 +19,11 @@
 - [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge)
 - [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge)
 
-**Grid Trim**
-- [GridTrimAlg](https://github.com/SamGomes/GIMME/wiki/GridTrimAlg)
-- [AgeSortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/AgeSortGridTrimAlg)
-- [QualitySortGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySortGridTrimAlg)
-- [QualitySoftMaxGridTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySoftMaxGridTrimAlg)
+**Player Data Trim**
+- [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/PlayerDataTrimAlg)
+- [AgeSortPlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/AgeSortPlayerDataTrimAlg)
+- [QualitySortPlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySortPlayerDataTrimAlg)
+- [ProximitySortPlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/ProximitySortPlayerDataTrimAlg)
 
 
 **Group Configuration Generation**
