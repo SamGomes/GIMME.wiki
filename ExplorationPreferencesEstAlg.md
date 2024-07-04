@@ -1,4 +1,4 @@
-![ExplorationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/Images/ExplorationPreferencesEstAlg.png)
+![ExplorationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/Images/ExplorationPreferencesEstAlg.drawio.png)
 
 ExplorationPreferencesEstAlg is an algorithm that explores different players' possible preferences, and picks the best one. It acts in a similar way to [PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGenAlg), in the sense that it tests several profiles and picks the one found closer to the real preference of a learner. 
 
