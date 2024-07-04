@@ -20,7 +20,7 @@ This class is a child of [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/w
 - creationTimeSort(elem: PlayerState): Date
 ```
 ### Description
-(auxiliary) Comparer to sort a list by age.
+Comparer to sort a list by age.
 # 
 
 
