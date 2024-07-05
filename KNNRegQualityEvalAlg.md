@@ -1,6 +1,6 @@
 ![KNNRegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/Images/KNNRegQualityEvalAlg.drawio.png)
 
-This class is a child of [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg). It contains the procedure for the estimation of new states using the algorithm K-Nearest Neighbors for Regression.
+This class is a child of [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg). It contains the procedure for the estimation of new states using the algorithm [K-Nearest Neighbors for Regression](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm).
 
 # Constructor and Attributes
 
