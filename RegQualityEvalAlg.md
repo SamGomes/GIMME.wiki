@@ -1,4 +1,4 @@
-![RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/Images/RegQualityEvalAlg.png)
+![RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/Images/RegQualityEvalAlg.drawio.png)
 
 This class is a child of [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) and abstracts regression-based quality evaluation of a group. This implies using a regression method to infer a new learner state from a given interactions profile and evaluating the quality of that state.
 
