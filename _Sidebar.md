@@ -40,6 +40,15 @@
 - [ExploitationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExploitationPreferencesEstAlg)
 - [ExplorationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExplorationPreferencesEstAlg)
 
-**Regression**
-- [RegressionAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
-- [KNNRegression](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
+**Quality Evaluation Algorithms**
+- [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)
+- Group-Based Quality Evaluation:
+	- [GroupQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/GroupQualityEvalAlg)
+	- [DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/DiversityQualityEvalAlg)
+- Regression-Based Quality Evaluation:
+	- [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg)
+	- [KNNRegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegQualityEvalAlg)
+- Tabular Quality Evaluation:
+	- [TabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
+	- [SynergiesTabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
+
