@@ -21,20 +21,6 @@ This class is a child of [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki
 # Methods
 
 ```python 
-+ isTabular(): bool
-```
-### Description
-For this algorithm, this method returns ```False```.
-#
-
-```python 
-+ isGroupPredict(): bool
-```
-### Description
-For this algorithm, this method returns ```True```.
-#
-
-```python 
 - getPersonalitiesListFromPlayerIds(groupIds: int[]): PlayerPersonality[]
 ```
 ### Description
@@ -48,3 +34,6 @@ _(auxiliary)_ A method that returns the personalities of the players of a group.
 ### Description
 _(auxiliary)_ A method that calculates a diversity value based on a set of personalities.
 #
+
+This class overrides ```isTabular()```, ```isGroupPredict()```, ```predict(profile: InteractionsProfile, playerId: int)```, and ```groupPredict(groupIds: int[])``` (see [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)). 
+For this algorithm, ```isTabular()``` method returns ```False``` and ```isGroupPredict()``` method returns ```True```.
