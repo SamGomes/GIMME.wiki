@@ -4,6 +4,34 @@
 - [Adaptation](https://github.com/SamGomes/GIMME/wiki/Adaptation)
 
 
+**Group Configuration Generation**
+- [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
+- [RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
+- [PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGenAlg)
+	<!-- - Pure Random Search Variants: --> <!-- - [AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGenAlg) _(legacy)_ -->
+- [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
+- [ODPIPConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ODPIPConfigsGenAlg) _(exact)_
+- [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg)
+
+**Preferences Estimation**
+- [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg)
+- [ExploitationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExploitationPreferencesEstAlg)
+- [ExplorationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExplorationPreferencesEstAlg)
+
+**Quality Evaluation Algorithms**
+- [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)
+<!-- - Group-Based Quality Evaluation:
+	 - [GroupQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/GroupQualityEvalAlg)) -->
+- [DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/DiversityQualityEvalAlg)
+- Regression-Based Quality Evaluation:
+	- [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg)
+	- [KNNRegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegQualityEvalAlg)
+- Tabular Quality Evaluation:
+	- [TabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
+	- [SynergiesTabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
+
+
+
 **Auxiliary Structures**
 - [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile)
 - [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics)
@@ -23,32 +51,3 @@
 - [AgeSortPlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/AgeSortPlayerDataTrimAlg)
 - [QualitySortPlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/QualitySortPlayerDataTrimAlg)
 - [ProximitySortPlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/ProximitySortPlayerDataTrimAlg)
-
-
-**Group Configuration Generation**
-- [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)
-- [RandomConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/RandomConfigsGenAlg)
-- Pure Random Search Variants:
-	- [PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/PureRandomSearchConfigsGenAlg)
-	- [AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGenAlg) _(legacy)_
-- [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
-- [ODPIPConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ODPIPConfigsGenAlg) _(exact)_
-- [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg)
-
-**Preferences Estimation**
-- [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg)
-- [ExploitationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExploitationPreferencesEstAlg)
-- [ExplorationPreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/ExplorationPreferencesEstAlg)
-
-**Quality Evaluation Algorithms**
-- [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)
-- Group-Based Quality Evaluation:
-	- [GroupQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/GroupQualityEvalAlg)
-	- [DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/DiversityQualityEvalAlg)
-- Regression-Based Quality Evaluation:
-	- [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg)
-	- [KNNRegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegQualityEvalAlg)
-- Tabular Quality Evaluation:
-	- [TabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
-	- [SynergiesTabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
-
