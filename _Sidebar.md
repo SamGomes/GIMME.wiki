@@ -27,8 +27,8 @@
 	- [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg)
 	- [KNNRegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegQualityEvalAlg)
 - Tabular Quality Evaluation:
-	- [TabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegressionAlg)
-	- [SynergiesTabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegression)
+	- [TabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/TabQualityEvalAlg)
+	- [SynergiesTabQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/SynergiesTabQualityEvalAlg)
 
 
 
