@@ -15,7 +15,7 @@ This class is a child of [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the player data storage. |
-| qualityWeights: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - | The importance given to each characteristic when computing the quality of a state. |
+| qualityWeights: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | {ability = 0.5, engagement = 0.5} | The importance given to each characteristic when computing the quality of a state. |
 
 
 # Methods
