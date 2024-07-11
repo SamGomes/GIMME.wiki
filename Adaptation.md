@@ -8,7 +8,7 @@ As instances of Adaptation can be initialized and executed whenever, adaptations
 ### Constructor
 
 ```python 
-__init__(
+Adaptation(
             player_model_bridge: PlayerModelBridge,
             task_model_bridge: TaskModelBridge,
             configs_gen_alg: ConfigsGenAlg,
