@@ -8,42 +8,26 @@ As instances of Adaptation can be initialized and executed whenever, adaptations
 ### Constructor
 
 ```python 
-+ Adaptation()
+__init__(
+            player_model_bridge: PlayerModelBridge,
+            task_model_bridge: TaskModelBridge,
+            configs_gen_alg: ConfigsGenAlg,
+            name: string
+
+    ): void
 ```
 ### Attributes
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the player data models. |
-| taskModelBridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the task data models. |
-| configsGenAlg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | - | The group formation (coalitions structure generation) algorithm to be used. |
+| player_model_bridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the player data models. |
+| task_model_bridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the task data models. |
+| configs_gen_alg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | - | The group formation (coalitions structure generation) algorithm to be used. |
 | name: string | - | A name for the Adaptation (for debug or if identification is needed). |
 # 
 
 
-# Methods
 ```python 
-+ init(
-            playerModelBridge: PlayerModelBridge,
-            taskModelBridge: TaskModelBridge,
-            configsGenAlg: ConfigsGenAlg,
-            name:string
-
-    ): void
-```
-### Description
-This method initializes the Adaptation, getting it ready for the execution of iterations.
-
-### Parameters
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerModelBridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the player data models. |
-| taskModelBridge: [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge) | - | The connector for the task data models. |
-| configsGenAlg: [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg) | - | The group formation (coalitions structure generation) algorithm to be used. |
-| name: string | - | A name for the Adaptation (for debug or if identification is needed). |
-# 
-
-```python 
-+ iterate(): dict { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }
+iterate(): dict { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }
 ```
 ### Description
 This method triggers the beginning of a new iteration using the current Adaptation configuration.
@@ -60,78 +44,62 @@ Returns a dictionary with the following entries:
 
 
 ```python 
-+ bootstrap(numBootstrapIterations: int): void
+bootstrap(num_bootstrap_iterations: int): void
 ```
 ### Description
 This method performs a bootstrap on the current adaptation process, simulating the learners progression over a number of iterations.
+# 
 
-### Parameters
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| numBootstrapIterations: int | - | The number of bootstrap iterations. |
+```python 
+set_name(name: string): void
+```
+### Description
+This method is a setter for the member ```name```.
+# 
+
+```python 
+get_name(): string
+```
+### Description
+This method is a getter for the member ```name```.
+# 
+
+```python 
+__select_task(possible_task_ids: int[], best_config_profile: InteractionProfile, avg_characteristics: PlayerCharacteristics): int
+```
+### Description
+This method returns a new task tailored to a group through its profile and average state. It returns the ID of that task in the [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge).
+# 
+
+```python 
+__simulate_reaction(player_id: int): PlayerState
+```
+### Description
+This method simulates the reaction of a given player to the task attributed to their group, and returns the simulated [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState). 
 # 
 
 
 ```python 
-- selectTask(possibleTaskIds: int[], bestConfigProfile: InteractionProfile, avgCharacteristics: PlayerCharacteristics): int
+__calc_reaction(state: PlayerState, player_id: int): PlayerState
 ```
-### Parameters
-This method selects a new task tailored to a group through its profile and average state. It returns the ID of that task in the [TaskModelBridge](https://github.com/SamGomes/GIMME/wiki/TaskModelBridge).
-
-|Name: expected type | Default value |  Description|
-|----------------------------------------------|--------------------------|-----------------------------------------------------------|
-| possibleTaskIds: int[] | - |  a list of possible tasks to choose |
-| bestConfigProfile: [InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/InteractionsProfile) | - |  The profile of the group. |
-| avgCharacteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics) | - |  The average characteristics of the group. |
-
-### Return
-|Expected type | Description|
-|----------------------------------------------|-----------------------------------------------------------|
-| int | The chosen task. |
-# 
-
-
-```python 
-- simulateReaction(playerID: int): PlayerState
-```
-### Parameters
-This method simulates the reaction of a given player to the task attributed to their group.
-
-|Name: expected type | Default value |  Description|
-|----------------------------------------------|--------------------------|-----------------------------------------------------------|
-| playerID: int | - |  The ID of the player to simulate.  |
-
-### Return
-|Expected type | Description|
-|----------------------------------------------|-----------------------------------------------------------|
-| [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | The simulated learning state. |
-#
-
-
-```python 
-- calcReaction(state: PlayerState, playerID: int): PlayerState
-```
-### Parameters
+### Description
 An auxiliary method of ```simulateReaction```.
-
-|Name: expected type | Default value |  Description|
-|----------------------------------------------|--------------------------|-----------------------------------------------------------|
-| state: [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | - |  The state of the learner before the progression simulation.  |
-| playerID: int | - |  The ID of the player to simulate.  |
-
-### Return
-|Expected type | Description|
-|----------------------------------------------|-----------------------------------------------------------|
-| [PlayerState](https://github.com/SamGomes/GIMME/wiki/PlayerState) | The simulated learning state. |
+# 
 
 # Example
 
 ```python
+configs_gen_alg = RandomConfigsGenAlg(
+    player_model_bridge=player_bridge,
+    interactions_profile_template=prof_template.generate_copy(),
+    preferred_number_of_players_per_group=preferred_num_group_players
+)
+course_adapt = Adaptation(name="Test Adaptation",
+                          player_model_bridge=player_bridge,
+                          task_model_bridge=task_bridge,
+                          configs_gen_alg=configs_gen_alg)
 
-statisticsCourseAdapt = Adaptation()
-statisticsCourseAdapt.init(playerBridge, taskBridge, regAlg = KNNRegression(3), configsGenAlg = GIMMEConfigsGen(numberOfConfigChoices=50, preferredNumberOfPlayersPerGroup = 5, PlayerCharacteristics(ability=0.5, engagement=0.5)), fitAlg = WeightedFitness(), name="Statistics Course Adaptation")
-
-#do 50 iterations of statisticsCourseAdapt and print each chosen configuration
+# do 50 iterations of statisticsCourseAdapt and print each chosen configuration
 for i in range(50):
-    print(statisticsCourseAdapt.iterate()["groups"]) #print chosen configuration
+    print(course_adapt.iterate()["groups"])  # print chosen configuration
 ```
