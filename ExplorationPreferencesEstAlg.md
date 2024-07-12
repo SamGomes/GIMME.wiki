@@ -14,7 +14,7 @@ ExplorationPreferencesEstAlg(
         num_tested_player_profiles: int): void
 ```
 
-### Attributes
+### Members
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
@@ -23,6 +23,6 @@ ExplorationPreferencesEstAlg(
 | __num_tested_player_profiles: int | 100 | The number of tested profiles when determining each learner's preference. |
 
 
-# Members
+# Functions
 
 Overrides ```updateEstimates()``` (see [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg)).
