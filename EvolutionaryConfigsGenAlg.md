@@ -45,7 +45,7 @@ For the profiles, there is a 50\% chance of each dimension decreasing or increas
 The fitness is computed resorting to a given [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg). 
 
 
-# Constructor and Attributes
+# Constructor and Members
 
 ### Constructor
 
@@ -75,7 +75,7 @@ EvolutionaryConfigsGenAlg(
         separated_player_constraints: string = ""): void
 ```
 
-### Attributes
+### Members
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | __quality_eval_alg: [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) | - | The algorithm used to evaluate the quality of a group configuration. |
