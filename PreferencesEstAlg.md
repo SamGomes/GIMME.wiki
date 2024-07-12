@@ -15,7 +15,7 @@ PreferencesEstAlg(player_model_bridge: PlayerModelBridge): void
 | player_model_bridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the player data storage. |
 
 
-# Members
+# Functions
 ```python 
 update_estimates(): void
 ```
