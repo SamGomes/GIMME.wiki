@@ -2,19 +2,21 @@
 
 PlayerPersonality is an abstract class that represents the inherent preference of a subject through their personality. Different personality models can be implemented as subclasses. 
 
+# Constructor and Members
+
 ### Constructor
 
 ```python 
 PlayerPersonality(): void
 ```
 
-### Attributes
+### Members
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | _(auto,auxiliary)_ _max_difference_value: decimal | 1.0 | Used if the distance between personality profiles is needed. The maximum difference value between two personalities. |
 
-# Methods
+# Functions
 
 ```python 
 get_personality_string(): string {abstract}
