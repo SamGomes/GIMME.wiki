@@ -94,7 +94,7 @@ EvolutionaryConfigsGenAlg(
 | __toolbox: <from DEAP> | - | A ```base.Toolbox``` instance from DEAP. |
 | __pop: <from DEAP> | - | The ```population``` parameter manipulated in a DEAP algorithm. |
 | __hof: <from DEAP> | - | The ```halloffame``` parameter manipulated in a DEAP algorithm. |
-| __player_ids: int[] |  | A list with the player ids allows the algorithm to perceive changes in the selected players. |
+| __player_ids: int[] | - | A list with the player ids allows the algorithm to perceive changes in the selected players. |
 
 # Functions
 
