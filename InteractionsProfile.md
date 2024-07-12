@@ -1,136 +1,129 @@
 ![InteractionsProfile](https://github.com/SamGomes/GIMME/wiki/Images/InteractionsProfile.drawio.png)
 
-This class defines an interaction preference profile. It includes some methods that can be used to transform and manipulate the profile.
+This class defines an interaction preference. It also includes some methods that can be used to transform and manipulate the preference profile.
 
+
+# Constructor and Members
 
 ### Constructor
 
 ```python 
-+ InteractionsProfile(dimensions: dict): void
+InteractionsProfile(dimensions: dict = {}): void
 ```
 
-### Attributes
+### Members
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | dimensions: dict | {} | The dictionary of dimension keys to values. |
-| dimensionality: int | _(derived from ```dimensions```)_ | The number of dimensions of the profile. |
+| __dimensionality: int | _(derived from ```dimensions```)_ | The number of dimensions of the profile. |
 
 
-# Methods
+# Functions
 
-
-# 
-```python 
-+ reset(): void
-```
-### Description
-It sets all dimensions to 0.
-# 
 
 ```python 
-+ init(): void
+init(): InteractionsProfile
 ```
 ### Description
-_(legacy)_ This method is equivalent to ```reset()```.
+Sets all dimensions to 0.
 # 
 
 ```python 
-+ generateCopy(): InteractionsProfile
+generateCopy(): InteractionsProfile
 ```
 ### Description
-It returns a copy of the caller.
+Returns a copy of the caller.
 # 
 
 ```python 
-- normalization(profile: InteractionsProfile): InteractionsProfile
+__normalization(profile: InteractionsProfile): InteractionsProfile
 ```
 ### Description
-_(auxiliary)_ A method that returns a normalized copy of a given profile.
+_(auxiliary)_ Returns a normalized copy of a given profile.
 # 
 
 ```python 
-+ normalize(): InteractionsProfile
+normalize(): InteractionsProfile
 ```
 ### Description
-It normalizes the caller and returns it.
+Normalizes the caller and returns it.
 # 
 
 ```python 
-+ normalized(): InteractionsProfile
+normalized(): InteractionsProfile
 ```
 ### Description
-It returns a normalized copy of the caller.
+Returns a normalized copy of the caller.
 
 
 
 
 # 
 ```python 
-- randomization(profile: InteractionsProfile): InteractionsProfile
+__randomization(profile: InteractionsProfile): InteractionsProfile
 ```
 ### Description
-_(auxiliary)_ A method that returns a randomized copy of a given profile.
+_(auxiliary)_ Returns a randomized copy of a given profile.
 
 # 
 ```python 
-+ randomize(): InteractionsProfile
+randomize(): InteractionsProfile
 ```
 ### Description
-It randomizes the caller and returns it.
+Randomizes the caller and returns it.
 
 # 
 ```python 
-+ randomized(): InteractionsProfile
+randomized(): InteractionsProfile
 ```
 ### Description
-It returns a randomized copy of the caller.
+Returns a randomized copy of the caller.
 #
 
 
 
-
 ```python 
-+ distanceBetween(profileToTest: InteractionsProfile): float
+distance_between(profile_to_test: InteractionsProfile): decimal
 ```
 ### Description
-A method that calculates the Euclidean distance between the caller and another profile.
+Calculates the Euclidean distance between the caller and another profile.
 #
 
 ```python 
-+ sqrDistanceBetween(profileToTest: InteractionsProfile): float
+sqr_distance_between(profile_to_test: InteractionsProfile): decimal
 ```
 ### Description
-A method that calculates the squared Euclidean distance between the caller and another profile.
-#
-
-
-```python 
-+ flattened(): object[]
-```
-### Description
-It returns an array with the values of the ```dimensions``` of the caller.
+Calculates the squared Euclidean distance between the caller and another profile.
 #
 
 
 ```python 
-+ unflatten(array: object[]): InteractionsProfile
+flattened(): object[]
 ```
 ### Description
-It assigns the ```dimensions``` values of the caller as the elements of a given array in the same order. Returns the updated caller. 
+Returns an array with the values of the ```dimensions``` of the caller.
 #
 
 
 ```python 
-+ unflattened(array: object[]): InteractionsProfile
+unflatten(array: object[]): InteractionsProfile
 ```
 ### Description
-It copies the caller and assigns the ```dimensions``` values of the copy as the elements of a given array in the same order. Returns the caller's copy. 
+Assigns the ```dimensions``` values of the caller as the elements of a given array in the same order. Returns the updated caller. 
 #
 
 
 ```python 
-- unflattenFunc(profile: InteractionsProfile, array: object[]): InteractionsProfile
+unflattened(array: object[]): InteractionsProfile
 ```
 ### Description
-_(auxiliary)_  A method that assigns ```dimensions``` values of a given profile as the elements of a given array in the same order.
+Copies the caller and assigns the ```dimensions``` values of the copy as the elements of a given array in the same order. Returns the caller's copy. 
+#
+
+
+```python 
+__unflatten_func(profile: InteractionsProfile, array: object[]): InteractionsProfile
+```
+### Description
+_(auxiliary)_  Assigns ```dimensions``` values of a given profile as the elements of a given array in the same order.
