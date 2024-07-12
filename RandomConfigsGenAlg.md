@@ -2,7 +2,7 @@
 
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains the procedure for the formation of random group organizations. No optimization technique is used. Just uniformly distributed randomness...
 
-# Constructor and Attributes
+# Constructor and Members
 
 ### Constructor
 ```python 
@@ -15,5 +15,5 @@ RandomConfigsGenAlg(player_model_bridge: PlayerModelBridge,
         separated_player_constraints: string = "")
 ```
 
-# Methods
+# Functions
 Overrides ```organize()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)).
