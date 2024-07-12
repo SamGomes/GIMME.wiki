@@ -5,7 +5,9 @@ This class also manipulates learner constraints. Such constraints inform the sys
 
 _Note: Some of these approaches were renamed in newest versions (see version 1.6.5. for the previous names)._
 
-##Group Configuration Representation
+# Representations
+
+## Group Configurations
 A complete group configuration returned by a ConfigsGenAlg is a dictionary with the following entries:
 |Name: expected type| Description|
 |----------------------------------------------------------------|-----------------------------------------------------------------|
@@ -14,7 +16,7 @@ A complete group configuration returned by a ConfigsGenAlg is a dictionary with 
 | avgCharacteristics: [PlayerCharacteristics](https://github.com/SamGomes/GIMME/wiki/PlayerCharacteristics)[] | The average learning states of each group, in the order that the groups appear in ```groups```. |
 | tasks: int[] | The tasks assigned for each group, in the order that the groups appear in ```groups```. |
 
-## Constraint Representation
+## Constraints
 A constraint is represented by a dictionary ```{ players: int[], type: string {"JOINT","SEPARATE"} }``` with the following entries:
 |Name: expected type| Description| 
 |----------------------------------------------------------------|-----------------------------------------------------------------| 
@@ -22,11 +24,11 @@ A constraint is represented by a dictionary ```{ players: int[], type: string {"
 | type: string {"JOINT","SEPARATE"} | The type of constraint. | 
 
 
-## Binary Group Representation
+## Groups as Binary Numbers
 For efficiency, this class enables the encoding of a group to an integer, making use of its binary representation. For this representation, the enabled bits of a number represent the player ids in the group.
 
 
-# Constructor and Attributes
+# Constructor and Members
 
 ### Constructor
 
@@ -53,13 +55,13 @@ ConfigsGenAlg(player_model_bridge: PlayerModelBridge,
 
 _*A ```preferred_num_players_per_group``` may be passed instead, informing a preferred group size to consider. When filled (not ```None```), the configurations will try following a fixed group size. Whenever such cannot be achieved, the system distributes the remaining learners by the already formed groups._
 
-# Methods
+# Functions
 
 ```python 
 organize(): <group configuration>
 ```
 ### Description
-Abstract method used to generate and return a group configuration (see above).
+Used to generate and return a group configuration (see above).
 
 # 
 
@@ -96,7 +98,7 @@ Retrieves all current group formation constraints. See above for the representat
 get_completion_percentage(): decimal
 ```
 ### Description
-_(auxiliary)_ A method that returns the current completion percentage of the algorithm.
+_(auxiliary)_ Returns the current completion percentage of the algorithm.
 #
 
 
@@ -108,7 +110,7 @@ _(auxiliary)_ A method that returns the current completion percentage of the alg
 _random_config_generator(player_ids: int[], min_num_groups: int, max_num_groups: int): int[][]
 ```
 ### Description
-A method that generates a random group configuration.
+Generates a random group configuration.
 
 ### Return
 |Expected type| Description|
@@ -123,7 +125,7 @@ _verify_coalition_validity(config: int[],
                             player_separated_requirements: int[][], players_without_group: int[]): int[]
 ```
 ### Description
-A method that verifies if a group (coalition) follows constraints, and returns an updated group (used in ```_random_config_generator```).
+Verifies if a group (coalition) follows constraints, and returns an updated group (used in ```_random_config_generator```).
 #
 
 ```python 
