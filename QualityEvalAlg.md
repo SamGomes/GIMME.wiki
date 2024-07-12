@@ -53,5 +53,4 @@ print("\nreturn: "+ str(
         [1, 2, 5, 8])
         , 2)))
 #prints, e.g., return: 0.57
-...
 ```
