@@ -90,7 +90,8 @@ A method called to set the current preference profile of a player.
 
 # Example
 ```python
-#custom player bridge which adds other auxiliary methods to the interface methods
+from GIMMECore import PlayerModelBridge
+
 class CustomPlayerModelBridge(PlayerModelBridge):
     def __init__(self):
         self.players = []
