@@ -83,17 +83,17 @@ Returns a randomized copy of the caller.
 
 
 ```python 
-sqr_distance_between(profile_to_test: InteractionsProfile): decimal
-```
-### Description
-Calculates the squared Euclidean distance between the caller and another profile.
-#
-
-```python 
 distance_between(profile_to_test: InteractionsProfile): decimal
 ```
 ### Description
 Calculates the Euclidean distance between the caller and another profile.
+#
+
+```python 
+sqr_distance_between(profile_to_test: InteractionsProfile): decimal
+```
+### Description
+Calculates the squared Euclidean distance between the caller and another profile.
 #
 
 
