@@ -2,9 +2,9 @@
 
 This class is a child of [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg). It contains the procedure for estimating the quality of a group based on the diversity of its members' estimated preferences. 
 
-# Constructor and Attributes
+# Constructor and Members
 
-### Constructor and Members
+### Constructor
 
 ```python 
 DiversityQualityEvalAlg(playerModelBridge: PlayerModelBridge, diversityWeight: decimal): void
