@@ -3,7 +3,7 @@
 ```Adaptation``` encapsulates all the functionalities of GIMME. It is the highest level class, responsible for initializing and executing adaptation iterations. 
 As instances of Adaptation can be initialized and executed whenever, adaptations can dynamically be reconfigured with different arguments. No direct coupling exists between the player and task models and ```Adaptation``` and so, even if, e.g., the number of players or tasks changes, the module can be executed.
 
-# Constructor and Attributes
+# Constructor and Members
 
 ### Constructor
 
@@ -16,7 +16,7 @@ Adaptation(
 
     ): void
 ```
-### Attributes
+### Members
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | player_model_bridge: [PlayerModelBridge](https://github.com/SamGomes/GIMME/wiki/PlayerModelBridge) | - | The connector for the player data models. |
@@ -25,6 +25,8 @@ Adaptation(
 | name: string | - | A name for the Adaptation (for debug or if identification is needed). |
 # 
 
+
+# Functions
 
 ```python 
 iterate(): dict { groups: int[][], profiles: InteractionsProfile[], avgCharacteristics: PlayerCharacteristics[], tasks: int[] }
