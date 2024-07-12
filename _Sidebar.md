@@ -22,6 +22,7 @@
 - [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)
 - Group-Based Quality Evaluation:
 	 - [GroupQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/GroupQualityEvalAlg)
+	 - [DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/DiversityQualityEvalAlg)
 - Regression-Based Quality Evaluation:
 	- [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg)
 	- [KNNRegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegQualityEvalAlg)
