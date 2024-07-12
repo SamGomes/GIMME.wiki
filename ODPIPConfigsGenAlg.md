@@ -1,6 +1,6 @@
 ![ODPIPConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/ODPIPConfigsGenAlg.drawio.png)
 
-This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains a group formation procedure inspired by the ODP-IP algorithm (see this [paper]() for more information about ODP-IP), an algorithm which benefits from the concorrent execution of the two algorithms ODP and IP. 
+This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains a group formation procedure inspired by the ODP-IP algorithm (see this [paper](http://www.cs.ox.ac.uk/files/5616/CS-RR-13-09.pdf) for more information about ODP-IP), an algorithm that benefits from the concurrent execution of the two algorithms ODP and IP. 
 A difference is that instead of executing ODP and IP in parallel, ODP is used to search a part of the group configuration space and inform a subsequent IP search. This means that this version is not applying the full potential of the algorithm and acts as a proof-of-concept for future versions. 
 
 This algorithm is exact, meaning it returns the optimal solution. Even though its implementation is optimized via a binary representation and a C++ solver, its execution times grow fast with the number of added players which means it must be applied with care.  
@@ -40,7 +40,7 @@ ODPIPConfigsGenAlg(
 __compute_all_coalitions_values(): decimal[]
 ```
 ### Description
-Computes all group quality values, resorting to the [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) passed as a parameter.
+Returns all group quality values, resorting to the [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) passed as a parameter.
 #
 
 Overrides ```organize()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)).
