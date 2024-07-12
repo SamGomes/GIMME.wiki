@@ -1,7 +1,7 @@
 ![PureRandomSearchConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/Images/PureRandomSearchConfigsGenAlg.drawio.png)
 
 This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg). It contains a group formation procedure inspired by the Pure Random Search algorithm (see this [paper](https://pure.tue.nl/ws/portalfiles/portal/4396577/7101031.pdf) for more information about Pure Random Search). 
-The algorithm generates and tests the quality of ```numberOfConfigChoices``` different random configurations, and selects the best one. 
+The algorithm generates and tests the quality of ```num_config_choices``` different random configurations, and selects the best one. 
 
 For each group in each configuration, the search considers the strong heuristic that the optimal profile for each group can be achieved by averaging the profiles of the players in that group. 
 This may not be the case when players have different learning rates or some preferences combine well with different preferences, which may easily lead the algorithm to compute a suboptimal group configuration.
@@ -20,7 +20,7 @@ PureRandomSearchConfigsGenAlg(player_model_bridge: PlayerModelBridge,
         interactions_profile_template: InteractionsProfile,
         quality_eval_alg: QualityEvalAlg,
         pref_est_alg: PreferencesEstAlg,
-        number_of_config_choices: int = 100,
+        num_config_choices: int = 100,
         preferred_num_players_per_group: int = None,
         min_num_players_per_group: int = 2,
         max_num_players_per_group: int = 5,
@@ -34,7 +34,7 @@ PureRandomSearchConfigsGenAlg(player_model_bridge: PlayerModelBridge,
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
 | __quality_eval_alg: [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) | - | The algorithm to be used for evaluating the quality of a group configuration. |
 | __pref_est_alg: [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg) | - | The algorithm used to build players' personality estimates |
-| __number_of_config_choices: int | 100 | The number of configurations to generate, from where to choose the best one. |
+| __num_config_choices: int | 100 | The number of configurations to generate, from where to choose the best one. |
 
 # Functions
 Overrides ```organize()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)).
