@@ -1,39 +1,37 @@
-![DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/Images/DiversityQualityEvalAlg.png)
+![DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/Images/DiversityQualityEvalAlg.drawio.png)
 
-This class is a child of [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg). It contains the procedure for testimating the quality of a group based on the diversity of its members' personalities.
+This class is a child of [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg). It contains the procedure for estimating the quality of a group based on the diversity of its members' estimated preferences. 
 
 # Constructor and Attributes
 
-### Constructor
+### Constructor and Members
 
 ```python 
-+ DiversityQualityEvalAlg(playerModelBridge: PlayerModelBridge, diversityWeight: decimal): void
+DiversityQualityEvalAlg(playerModelBridge: PlayerModelBridge, diversityWeight: decimal): void
 ```
 
-### Attributes
+### Members
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| playerModelBridge: PlayerModelBridge | - | The connector for the player data storage. |
-| diversityWeight: decimal | - | An attribute allowing the algorithm to value diversity or alignment. |
+| __diversity_weight: decimal{0..1} | - | An attribute allowing the algorithm to value diversity or alignment. |
 
 
-# Methods
+# Functions
 
 ```python 
-- getPersonalitiesListFromPlayerIds(groupIds: int[]): PlayerPersonality[]
+get_personalities_list_from_player_ids(group_player_ids: int[]): PlayerPersonality[]
 ```
 ### Description
-_(auxiliary)_ A method that returns the personalities of the players of a group.
+Returns the personalities of the players of a group.
 #
 
 
 ```python 
-- getTeamPersonalityDiveristy(personalities: PlayerPersonality[]): decimal
+get_team_personality_diveristy(personalities: PlayerPersonality[]): decimal
 ```
 ### Description
-_(auxiliary)_ A method that calculates a diversity value based on a set of personalities.
+Calculates a diversity value based on a set of personalities.
 #
 
-This class overrides ```isTabular()```, ```isGroupPredict()```, ```predict(profile: InteractionsProfile, playerId: int)```, and ```groupPredict(groupIds: int[])``` (see [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)). 
-For this algorithm, ```isTabular()``` method returns ```False``` and ```isGroupPredict()``` method returns ```True```.
+This class overrides ```evaluate``` (see [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)). 
