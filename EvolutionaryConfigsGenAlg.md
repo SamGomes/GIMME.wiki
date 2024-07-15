@@ -4,6 +4,8 @@ This class is a child of [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/
 A summarized description of GAs is given in the following [website](https://www.geeksforgeeks.org/genetic-algorithms/).
 Using this algorithm instead of the previous ones is that instead of just exploring new solutions, it also exploits the current ones while maintaining scalability.   
 
+_Note: due to some implementation limitations, some group configuration parameterizations are not supported. The user is advised to test if the needed configuration works and use other approach if the genetic one cannot be applied._
+
 # Genetic Structures and Operators
 
 ### Chromosome Representation
