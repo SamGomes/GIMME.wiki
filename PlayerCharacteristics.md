@@ -2,15 +2,17 @@
 
 This class stores learning characteristics. 
 
+# Constructor and Members
+
 ### Constructor
 
 ```python 
-+ PlayerCharacteristics(ability=0,
+PlayerCharacteristics(ability=0,
                         engagement=0, 
                         group_diversity=0): void
 ```
 
-### Attributes
+### Members
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
@@ -19,10 +21,10 @@ This class stores learning characteristics.
 | group_diversity: float | 0 | _(optional)_ The diversity of the group the learner is in. |
 
 
-# Methods
+# Functions
 
 ```python 
-+ reset(): void
+reset(): void
 ```
 ### Description
-It sets ```ability``` and ```engagement``` to 0.
+Sets ```ability``` and ```engagement``` to 0.

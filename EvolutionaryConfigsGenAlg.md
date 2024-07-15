@@ -45,117 +45,115 @@ For the profiles, there is a 50\% chance of each dimension decreasing or increas
 The fitness is computed resorting to a given [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg). 
 
 
-# Constructor and Attributes
+# Constructor and Members
 
 ### Constructor
 
 ```python 
-+ EvolutionaryConfigsGenAlg(playerModelBridge,
-        interactionsProfileTemplate,
-        qualityEvalAlg: QualityEvalAlg,
-        persEstAlg: PreferencesEstAlg,
-        preferredNumberOfPlayersPerGroup: int = None,
-        minNumberOfPlayersPerGroup: int = 2,
-        maxNumberOfPlayersPerGroup: int = 5,
-        initialPopulationSize: int = 100,
-        numberOfEvolutionsPerIteration: int = 500, 
-        
-        probOfCross: decimal = 0.7,         
-        
-        probOfMutation: decimal = 0.2,        
-        probOfMutationConfig: decimal = 0.2,         
-        probOfMutationGIPs: decimal = 0.2,
+EvolutionaryConfigsGenAlg(
+        player_model_bridge: PlayerModelBridge,         
+        interactions_profile_template: InteractionsProfile,
+        quality_eval_alg: QualityEvalAlg,
+        min_num_players_per_group: int = 2,
+        max_num_players_per_group: int = 5,    
+        preferred_num_players_per_group: int = None,   
 
-        numChildrenPerIteration: int = 5,
-        numSurvivors: int = 5,
+        initial_population_size: int = 100,         
+        num_evolutions_per_iteration: int = 500,
+        prob_cross: decimal = 0.7,         
+        
+        prob_mut: decimal = 0.2,        
+        prob_mut_config: decimal = 0.2,         
+        prob_mut_profiles: decimal = 0.2,
 
-        cxOp: string {"order", "simple"} = "order",
+        num_children_per_iteration: int = 5,
+        num_survivors: int = 5,
+
+        cx_op: string {"order", "simple"} = "order",
        
-        jointPlayerConstraints: string = "",
-        separatedPlayerConstraints: string = ""): void
+        joint_player_constraints: string = "",
+        separated_player_constraints: string = ""): void
 ```
 
-### Attributes
+### Members
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| qualityEvalAlg: [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) | - | The algorithm used to evaluate the quality of a group configuration. |
-| prefEstAlg: [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg) | - | The algorithm used to estimate the preference of a learner from their past states. |
-| initialPopulationSize: int | 100 | The number of individuals to generate before the first genetic iteration. |
-| numberOfEvolutionsPerIteration: int | 500 | The number of genetic iterations to perform each time the GA is executed (```organize``` is called). |
-| probOfCross: decimal | 0.7 | The probability of selecting the cross operator. |
-| probOfMutation: decimal | 0.2 | The probability of selecting the mutation operator. |
-| probOfMutationConfig: decimal | 0.2 | The probability of mutating the group configurations within the mutation operator. |
-| probOfMutationGIPs: decimal | 0.2 | The probability of mutating the group profiles within the mutation operator. |
-| numSurvivors: int | 5 | The number of allowed survivors between genetic iterations. |
-| cxOp: string {"order", "simple"} | "order" | Allows to use a simple crossover operator (see below), for debug purposes. |
+| __quality_eval_alg: [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) | - | The algorithm used to evaluate the quality of a group configuration. |
+| __initial_population_size: int | 100 | The number of individuals to generate before the first genetic iteration. |
+| __num_evolutions_per_iteration: int | 500 | The number of genetic iterations to perform each time the GA is executed (```organize``` is called). |
+| __prob_cross: decimal | 0.7 | The probability of selecting the cross operator. |
+| __prob_mut: decimal | 0.2 | The probability of selecting the mutation operator. |
+| __prob_mut_config: decimal | 0.2 | The probability of mutating the group configurations within the mutation operator. |
+| __prob_mut_profiles: decimal | 0.2 | The probability of mutating the group profiles within the mutation operator. |
+| __num_children_per_iteration: int | 5 | The number of generated offspring between genetic iterations. |
+| __num_survivors: int | 5 | The number of allowed survivors between genetic iterations. |
+| __cx_op: string {"order", "simple"} | "order" | Allows to use a simple crossover operator (see below), for debug purposes. |
+| __search_id: string | - | . |
+| __fitness_func_id: string | - | . |
+| __individual_id: string | - | . |
+| __toolbox: <from DEAP> | - | A ```base.Toolbox``` instance from DEAP. |
+| __pop: <from DEAP> | - | The ```population``` parameter manipulated in a DEAP algorithm. |
+| __hof: <from DEAP> | - | The ```halloffame``` parameter manipulated in a DEAP algorithm. |
+| __player_ids: int[] | - | A list with the player ids allows the algorithm to perceive changes in the selected players. |
 
-# Methods
+# Functions
 
 ```python 
-- resetGenAlg(): void
+__reset(): void
 ```
 ### Description
-Resets the population and current best solutions of the GA. Currently called before the GA execution in every ```organize```.
+Checks for changes in the selected players and updates the population and current best solutions of the GA. Currently called before group formation in every ```organize```.
 
 #
 
 ```python 
-- randomIndividualGenerator(playerIds: int[], maxNumGroups: int, minNumGroups: int): <Individual>
+__random_individual_generator(playerIds: int[], minNumGroups: int, maxNumGroups: int): <Individual>
 ```
 ### Description
-Internal method used to generate a random chromosome (group configuration with profiles).
+Used to generate a random chromosome (group configuration with profiles).
 
 #
 
 ```python 
-- randomProfileGenerator(): InteractionsProfile
+__cx_gimme_order(ind1: <Individual>, ind2: <Individual>): (<Individual>,<Individual>)
 ```
 ### Description
-Internal method used to generate a random profile.
-
+Implements the crossover operator (see above).
 #
 
 ```python 
-- cxGIMME_Order(ind1: <Individual>, ind2: <Individual>): (<Individual>, <Individual>)
+__cx_gimme_simple(ind1: <Individual>, ind2: <Individual>): (<Individual>,<Individual>)
 ```
 ### Description
-Internal method implementing the crossover operator (see above).
+_(legacy)_ Implements a crossover operator used for debug purposes.
 #
 
 ```python 
-- cxGIMME_Simple(ind1: <Individual>, ind2: <Individual>): (<Individual>, <Individual>)
+__mut_gimme(individual: <Individual>, pGIPs: decimal, pConfig: decimal): (<Individual>)
 ```
 ### Description
-_(legacy)_ Internal method implementing a crossover operator used for debug purposes.
+Implements the mutation operator.
 #
 
 ```python 
-- mutGIMME(individual: <Individual>, pGIPs: decimal, pConfig: decimal): (<Individual>)
+__calc_fitness_convergence_test(individual: <Individual>): decimal
 ```
 ### Description
-Internal method implementing the mutation operator.
+_(legacy)_ Calculates fitness in a way that makes the GA approximate a given fixed chromosome. This was used for debug purposes.
 #
 
 ```python 
-- calcFitness(individual: <Individual>): decimal
+__calc_fitness(individual: <Individual>): decimal
 ```
 ### Description
-Internal method to obtain an individual's fitness resorting to the [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) passed in the constructor.
+Obtains an individual's fitness resorting to the [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg) passed in the constructor.
 #
 
 ```python 
-- calcFitness_convergenceTest(individual: <Individual>): decimal
-```
-### Description
-_(legacy)_ Internal method that calculates fitness in a way that makes the GA approximate a given fixed chromosome. This was used for debug purposes.
-#
-
-```python 
-- selGIMME(individuals: <Individual>[], k: int, fit_attr: string = "fitness"): <Individual>[]
+__sel_gimme(individuals: <Individual>[], k: int, fit_attr: string = "fitness"): <Individual>[]
 ```
 ### Description
 Prepares and calls the method ```selBest``` from DEAP.
 #
 
-Overrides ```organize()``` and ```reset()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)). 
-```reset()``` calls the internal ```resetGenAlg()```.
+Overrides ```organize()``` (see [ConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ConfigsGenAlg)). 

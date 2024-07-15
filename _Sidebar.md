@@ -11,7 +11,7 @@
 	<!-- - Pure Random Search Variants: --> <!-- - [AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGenAlg) _(legacy)_ -->
 - [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
 - [ODPIPConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ODPIPConfigsGenAlg) _(exact)_
-- [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg)
+- [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg) _(legacy)_
 
 **Preferences Estimation**
 - [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg)
@@ -20,9 +20,9 @@
 
 **Quality Evaluation Algorithms**
 - [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)
-<!-- - Group-Based Quality Evaluation:
-	 - [GroupQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/GroupQualityEvalAlg)) -->
-- [DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/DiversityQualityEvalAlg)
+- Group-Based Quality Evaluation:
+	 - [GroupQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/GroupQualityEvalAlg)
+	 - [DiversityQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/DiversityQualityEvalAlg)
 - Regression-Based Quality Evaluation:
 	- [RegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/RegQualityEvalAlg)
 	- [KNNRegQualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/KNNRegQualityEvalAlg)

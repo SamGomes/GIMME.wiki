@@ -2,27 +2,21 @@
 
 This class is a child of [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/PlayerDataTrimAlg), which trims a list of states based on the age of the elements. The older states are discarded. 
 
-# Constructor and Attributes
-
-### Constructor
+# Constructor
 
 ```python 
-+ AgeSortPlayerDataTrimAlg(maxNumModelElements: int): void
+AgeSortPlayerDataTrimAlg(max_num_model_elements: int): void
 ```
-|Name: expected type| Default value | Description|
-|----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| maxNumModelElements: int | - | The maximum number of states in the trimmed list. |
 
-
-# Methods
+# Functions
 
 ```python 
-- creationTimeSort(elem: PlayerState): Date
+__creation_time_sort(elem: PlayerState): Date
 ```
 ### Description
-Comparer to sort a list by age.
+Sorting function to order a list by age.
 # 
 
 
-Overrides ```trimmedList(pastModelIncs: PlayerState[]): PlayerState[]``` (see [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/PlayerDataTrimAlg)).
+Overrides ```trimmedList``` (see [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/wiki/PlayerDataTrimAlg)).
 

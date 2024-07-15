@@ -7,35 +7,25 @@ This class is a child of [TabQualityEvalAlg](https://github.com/SamGomes/GIMME/w
 ### Constructor
 
 ```python 
-+ SynergiesTabQualityEvalAlg(playerModelBridge: PlayerModelBridge, 
-                             taskModelBridge: TaskModelBridge, 
-                             synergyTablePath: string): void
+SynergiesTabQualityEvalAlg(player_model_bridge: PlayerModelBridge,
+                           synergy_table_path: string): void
 ```
 
 ### Attributes
 
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| taskModelBridge: TaskModelBridge | - | The connector for the task data storage. |
-| synergyMatrix: decimal[][] | - | The value matrix. |
-| synergyTablePath: string | - | The path to fetch the value matrix. |
+| __synergy_matrix: decimal[][] | - | The value matrix. |
 
 
 # Methods
 
 ```python 
-- symmetrize(table: decimal[][]): decimal[][] 
+__symmetrize(table: decimal[][]): decimal[][] 
 ```
 ### Description
 This method allows to build the rest of the matrix as symmetric if only one diagonal is defined.
 #
 
-```python 
-- predictTasks(taskId: int, playerId: int): int {future feature}
-```
-### Description
-_(future feature)_ This method allows to recover a task from a task attribution matrix (currently it is not used). 
-# 
-
-This class overrides ```predict(profile: InteractionsProfile, playerId: int)``` (see [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)). 
+This class overrides ```evaluate``` (see [QualityEvalAlg](https://github.com/SamGomes/GIMME/wiki/QualityEvalAlg)). 
 
