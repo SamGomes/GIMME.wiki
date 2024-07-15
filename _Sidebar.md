@@ -11,7 +11,7 @@
 	<!-- - Pure Random Search Variants: --> <!-- - [AccuratePRSConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/AccuratePRSConfigsGenAlg) _(legacy)_ -->
 - [EvolutionaryConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/EvolutionaryConfigsGenAlg)
 - [ODPIPConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/ODPIPConfigsGenAlg) _(exact)_
-- [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg)
+- [CLinkConfigsGenAlg](https://github.com/SamGomes/GIMME/wiki/CLinkConfigsGenAlg) _(legacy)_
 
 **Preferences Estimation**
 - [PreferencesEstAlg](https://github.com/SamGomes/GIMME/wiki/PreferencesEstAlg)
