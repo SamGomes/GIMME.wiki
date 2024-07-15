@@ -8,7 +8,7 @@ This class is a child of [PlayerDataTrimAlg](https://github.com/SamGomes/GIMME/w
 ### Constructor
 
 ```python 
-+ ProximitySortPlayerDataTrimAlg(maxNumModelElements: int, epsilon: decimal = 0.01, accStateResidue: bool =  False): void
+ProximitySortPlayerDataTrimAlg(max_num_model_elements: int, epsilon: decimal = 0.01, acc_state_residue: bool =  False): void
 ```
 
 ### Members
