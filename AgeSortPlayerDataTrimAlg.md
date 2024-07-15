@@ -14,7 +14,7 @@ AgeSortPlayerDataTrimAlg(max_num_model_elements: int): void
 __creation_time_sort(elem: PlayerState): Date
 ```
 ### Description
-Compares states to sort a list by age.
+Sorting function to order a list by age.
 # 
 
 
