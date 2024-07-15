@@ -18,7 +18,7 @@ PlayerDataTrimAlg(max_num_model_elements: int): void
 
 # Function
 ```python 
-trimmed_list(past_model_incs: PlayerState[]): PlayerState[][] {abstract}
+trimmed_list(past_model_incs: PlayerState[]): PlayerState[][]
 ```
 ### Description
 _(abstract)_ Trims the list of player states passed as input and returns a list containing the updated ```pastModelIncs``` in the first position and the removed element(s) in the second position.
