@@ -13,7 +13,7 @@ PlayerDataTrimAlg(max_num_model_elements: int): void
 ### Member
 |Name: expected type| Default value | Description|
 |----------------------------------------------------------------|--------------------|-----------------------------------------------------------------|
-| _max_num_model_elements: int | - | The number of states (datapoints) to keep after trimming de player history. |
+| _max_num_model_elements: int | - | The number of states (datapoints) to keep after trimming the player history. |
 
 
 # Function
